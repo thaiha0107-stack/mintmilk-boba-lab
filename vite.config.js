@@ -418,6 +418,7 @@ function examsDirectoryPlugin() {
 }
 
 export default defineConfig({
+  base: '/',
   plugins: [
     react(),
     avatarsDirectoryPlugin(),
@@ -426,6 +427,9 @@ export default defineConfig({
     audioDirectoryPlugin(),
     examsDirectoryPlugin(),
   ],
+  build: {
+    outDir: 'dist',
+  },
   server: {
     host: '127.0.0.1',
     port: 5173,
