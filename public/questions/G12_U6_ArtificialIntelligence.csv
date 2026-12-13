@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+12,6,V,mcq,Never share your __ details—such as your citizen ID number or bank password—with a public chatbot.,personal,personalised,virtual,robotic,"personal (adj): thuộc về cá nhân, riêng tư; personalised (adj): được cá nhân hóa theo người dùng."
+12,6,V,mcq,The adaptive learning app creates a __ study schedule tailored to each student's strengths and weak areas.,personalised,personal,manual,humane,personalised (adj): được thiết kế riêng để phù hợp với từng người dùng.
+12,6,V,mcq,"Using __ reality headsets, students can take online field trips to historical sites without leaving class.",virtual,digital,automated,robotic,virtual reality (VR): thực tế ảo.
+12,6,V,mcq,"Twelfth-grade students can upload their test results, essays, and project awards onto a __ portfolio.",digital,virtual,humane,spare,digital portfolio: hồ sơ năng lực điện tử.
+12,6,V,mcq,Smart home __ such as robotic vacuum cleaners and voice-controlled air conditioners save time on chores.,appliances,applications,portfolios,evolutions,appliance (n): thiết bị gia dụng trong nhà; application (n): phần mềm ứng dụng.
+12,6,V,mcq,Educational __ installed on tablets allow teachers to grade quizzes and track student progress in seconds.,applications,appliances,spare parts,equipment,application (app): ứng dụng phần mềm chạy trên điện thoại/máy tính.
+12,6,V,mcq,We need to __ our home robot's battery and processor so it can map multi-floor houses much faster.,upgrade,update,discover,comment,upgrade (v): nâng cấp phần cứng/cấu hình lên phiên bản mạnh hơn; update (v): cập nhật dữ liệu/vá lỗi.
+12,6,V,mcq,Remember to __ the language learning app tonight to fix minor bugs and get the newest word list.,update,upgrade,invent,activate,update (v): cập nhật thông tin mới nhất hoặc vá lỗi phần mềm.
+12,6,V,mcq,Modern facial recognition software is __ of identifying registered students at the school gate quickly.,capable,able,possible,likely,"be capable of + V-ing: có năng lực, tính năng thực hiện việc gì (thường dùng cho công nghệ)."
+12,6,V,mcq,AI algorithms process massive amounts of raw __ from sensors before turning them into weather forecasts.,data,information,portfolio,maintenance,data (n): dữ liệu thô máy tính thu thập để xử lý.
+12,6,V,mcq,Sophia is a famous __ robot designed with realistic skin and facial expressions resembling a person.,human-like,humane,automatic,spare,"human-like (adj): có ngoại hình, biểu cảm giống con người; humane (adj): nhân đạo."
+12,6,V,mcq,"Our school's new STEM lab has been equipped with modern robotics __, including sensors and controllers.",equipment,device,appliance,application,"equipment (n, không đếm được): trang thiết bị nói chung."
+12,6,V,mcq,Online customer-support chatbots are popular because they provide __ service without needing breaks.,24/7,hands-on,human-like,facial,provide 24/7 service: cung cấp dịch vụ suốt ngày đêm.
+12,6,V,mcq,Using AI blindly as a homework shortcut can weaken students' __ thinking skills over time.,critical,digital,virtual,robotic,critical thinking skills: kỹ năng tư duy phản biện.
+12,6,W,mcq,Voice __ allows drivers to start navigation apps without taking their hands off the steering wheel.,activation,activate,active,actively,Voice activation: sự kích hoạt bằng giọng nói (cụm danh từ làm chủ ngữ).
+12,6,W,mcq,"Before launching a new educational app, engineers conduct a careful __ of student feedback.",analysis,analyse,analytical,analytically,Sau 'a careful' và trước 'of' cần danh từ: analysis (sự phân tích).
+12,6,W,mcq,Facial __ technology is increasingly used at airports to speed up passport checks and security.,recognition,recognise,recognisable,recognisably,Facial recognition: khả năng nhận diện khuôn mặt.
+12,6,W,mcq,Regular __ is essential to keep domestic robots running smoothly and prevent mechanical breakdowns.,maintenance,maintain,maintained,maintaining,"Sau tính từ 'Regular' cần danh từ: maintenance (sự bảo trì, bảo dưỡng)."
+12,6,W,mcq,Smart vacuum cleaners can return to their charging dock __ when their battery drops below twenty percent.,automatically,automatic,automate,automation,Bổ nghĩa cho động từ 'return' cần trạng từ: automatically (một cách tự động).
+12,6,G,mcq,Our IT teacher had the lab technician __ the latest coding software on all computers yesterday.,install,to install,installed,installing,Cấu trúc sai khiến chủ động: have + someone + V-inf -> install.
+12,6,G,mcq,"Because my laptop was running slowly, I got the computer shop __ its memory and clean the fan.",to upgrade,upgrade,upgraded,upgrading,Cấu trúc sai khiến chủ động: get + someone + to-V -> to upgrade.
+12,6,G,mcq,Many twelfth-grade students have their English essays __ by an AI grammar app before submission.,checked,check,checking,to check,Cấu trúc sai khiến bị động: have + something + V3/ed -> checked.
+12,6,V,fill,Science classes become far more engaging when students gain __ experience in the robotics lab.,hands-on,,,,gain hands-on experience: có được kinh nghiệm thực tiễn trực tiếp.
+12,6,V,fill,Imported home robots can be expensive to repair if local shops do not stock genuine __ parts.,spare,,,,"spare parts: phụ tùng, linh kiện thay thế."
+12,6,V,fill,"To __ the cleaning robot, just press the green power button on top of the device for three seconds.",activate,,,,"activate (v): kích hoạt, khởi động thiết bị."
+12,6,V,fill,Simply say the wake phrase to control the smart speaker by __ command while cooking.,voice,,,,voice command: ra lệnh bằng giọng nói.
+12,6,G,fill,Shy learners often feel more comfortable interacting __ an educational chatbot than speaking in class.,with,,,,Cấu trúc: interact with sb/sth (tương tác với ai/cái gì).
+12,6,G,fill,Educational chatbots can instantly comment __ students' homework and suggest grammar improvements.,on,,,,"Cấu trúc: comment on sth (nhận xét, chấm chữa bài làm)."
+12,6,G,fill,"In the near future, intelligent robots will take __ many dangerous and repetitive factory tasks.",over,,,,"Phrasal verb: take over (tiếp quản, đảm nhận thay thế)."
+12,6,W,fill,"A skilled __ must write clear, error-free code so the robot responds safely to voice commands.",programmer,,,,programmer (n): lập trình viên.
+12,6,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'nền tảng công nghệ, học tập': p / l / a / t / f / o / r / m",platform,,,,"platform (n) /ˈplætfɔːm/: nền tảng công nghệ, học tập trực tuyến."
+12,6,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'sự tiến hóa, phát triển': e / v / o / l / u / t / i / o / n",evolution,,,,"evolution (n) /ˌiːvəˈluːʃn/: sự tiến hóa, sự phát triển."
+12,6,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'tự động hóa': a / u / t / o / m / a / t / e,automate,,,,automate (v) /ˈɔːtəmeɪt/: tự động hóa.
+12,6,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'phân tích dữ liệu': a / n / a / l / y / s / e,analyse,,,,"analyse (v) /ˈænəlaɪz/: phân tích dữ liệu, bài làm."
+12,6,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'chức năng, nhiệm vụ': f / u / n / c / t / i / o / n",function,,,,"function (n) /ˈfʌŋkʃn/: chức năng, nhiệm vụ."
+12,6,V,listen,chatbot,chatbot,,,,chatbot /ˈtʃætbɒt/ (n): hộp trò chuyện tự động.
+12,6,V,listen,portfolio,portfolio,,,,"portfolio /pɔːtˈfəʊliəʊ/ (n): hồ sơ năng lực, bộ sưu tập thành tích."
+12,6,V,listen,robotic,robotic,,,,"robotic /rəʊˈbɒtɪk/ (adj): thuộc rô-bốt, giống rô-bốt."
+12,6,V,listen,advanced,advanced,,,,"advanced /ədˈvɑːnst/ (adj): tiên tiến, trình độ cao."
+12,6,V,listen,programme,programme,,,,programme /ˈprəʊɡræm/ (v): lập trình.

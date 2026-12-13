@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+10,8,V,mcq,"Many schools now use __, combining online lessons at home with classroom practice with teachers.",blended learning,online learning,distance education,self-study,blended learning (n.phr): phương pháp học tập kết hợp giữa trực tuyến và trực tiếp.
+10,8,V,mcq,__ interaction with classmates and teachers helps students ask questions and get immediate feedback.,Face-to-face,Bulky,Careless,Distant,"face-to-face (adj, adv): trực tiếp, mặt đối mặt."
+10,8,V,mcq,Setting clear weekly goals is a smart __ for improving reading speed and vocabulary retention.,strategy,distraction,shortage,schedule,"strategy (n): chiến lược, phương pháp học tập hiệu quả."
+10,8,V,mcq,Good __ helps group members divide tasks fairly and finish a class presentation on time.,teamwork,distraction,flow,pace,teamwork (n): kỹ năng làm việc nhóm.
+10,8,V,mcq,Constant phone notifications are a major __ that breaks students' attention during homework.,distraction,resource,strategy,schedule,"distraction (n): sự xao nhãng, thứ gây mất tập trung."
+10,8,V,mcq,Self-paced courses let each student learn at a comfortable __ without feeling rushed.,pace,speed,flow,control,at a comfortable pace / at one's own pace: theo nhịp độ học tập phù hợp với bản thân.
+10,8,V,mcq,Clear examples and logical transitions help keep the __ of a presentation smooth and easy to follow.,flow,pace,schedule,access,"flow (n): dòng chảy, mạch bài giảng/bài thuyết trình trôi chảy."
+10,8,V,mcq,__ quizzes give immediate feedback and show learners why an answer is right or wrong.,Interactive,Traditional,Bulky,Careless,interactive (adj): có tính tương tác.
+10,8,V,mcq,"__ happens entirely online, whereas __ combines online study with in-person classes.",Online learning / Blended learning,Blended learning / Online learning,Teamwork / Distraction,Schedule / Flow,online learning (học trực tuyến hoàn toàn) vs. blended learning (học kết hợp).
+10,8,V,mcq,Students __ reference PDFs to their tablets and __ completed tasks to the class portal.,download / upload,upload / download,charge / measure,focus / spill,download (tải về máy) vs. upload (tải lên hệ thống).
+10,8,V,mcq,"Teachers provide lesson __ for the unit, while learners explore reliable online __.",materials / resources,resources / materials,distractions / materials,schedules / distractions,material (học liệu cụ thể của bài) vs. resource (nguồn tài nguyên học tập rộng lớn).
+10,8,V,mcq,"Loud background noise can be very __, leaving students feeling __ during revision.",distracting / distracted,distracted / distracting,interactive / distracting,independent / distracting,distracting (gây mất tập trung — cho sự vật/tiếng ồn) vs. distracted (bị mất tập trung — cho người).
+10,8,V,mcq,Follow the lab __ carefully before choosing the __ of your science experiment.,instructions / directions,directions / instructions,schedules / flows,resources / distractions,"instruction (hướng dẫn chi tiết cách làm) vs. direction (phương hướng, định hướng)."
+10,8,V,mcq,Teammates should __ project ideas calmly rather than __ over small details.,discuss / argue,argue / discuss,download / upload,focus / distract,discuss (thảo luận xây dựng) vs. argue (tranh cãi gay gắt).
+10,8,V,mcq,"Once your tablet __ to Wi-Fi, you can __ all digital textbooks and exercises.",connects / accesses,accesses / connects,downloads / connects,focuses / connects,connect to Wi-Fi (kết nối mạng) và access files/textbooks (truy cập học liệu).
+10,8,V,mcq,International online projects help students __ their horizons and understand new cultures.,broaden,break,lose,waste,"Idiom: broaden one's horizons (mở rộng tầm nhìn, kiến thức)."
+10,8,W,mcq,Good __ before a lesson helps students follow new topics more easily.,preparation,prepare,prepared,preparatory,Sau tính từ 'Good' cần danh từ: preparation (sự chuẩn bị).
+10,8,W,mcq,Quiet rooms help learners improve their __ when reading long academic texts.,concentration,concentrate,concentrated,concentrating,Sau tính từ sở hữu 'their' cần danh từ: concentration (sự tập trung).
+10,8,W,mcq,Blended learning encourages __ and self-discipline among high schoolers.,independence,independent,independently,dependent,Sau động từ 'encourages' cần danh từ: independence (sự tự lập).
+10,8,W,mcq,Summarising main ideas in your own words is an __ way to check understanding after reading.,effective,effect,effectively,effectiveness,Trước danh từ 'way' cần tính từ: effective (có hiệu quả).
+10,8,W,mcq,Learners can plan their study time __ to match their weekly revision goals.,strategically,strategy,strategic,strategize,Bổ nghĩa cho động từ 'plan' cần trạng từ: strategically (một cách có chiến lược).
+10,8,G,mcq,Remember to __ of your account when using a computer in the school library.,log out,break down,run on,wipe away,Phrasal verb: log out of (đăng xuất khỏi tài khoản).
+10,8,V,fill,"High school students now __ easy access to online dictionaries, videos, and study forums.",have,,,,Collocation: have/gain access to (có quyền truy cập/tiếp cận với).
+10,8,V,fill,Learners often __ research online before preparing slides for a group presentation.,do,,,,"Collocation: do/conduct research (thực hiện nghiên cứu, tìm hiểu thông tin)."
+10,8,V,fill,Taking clear __ during lectures makes reviewing key points much easier before exams.,notes,,,,Collocation: take notes (ghi chép bài).
+10,8,V,fill,Group discussions encourage classmates to __ ideas and learn from one another.,exchange,,,,Collocation: exchange ideas (trao đổi ý tưởng).
+10,8,V,fill,Pop-up chat messages can make students __ focus while doing a practice test.,lose,,,,Collocation: lose focus / concentration (mất tập trung).
+10,8,G,fill,You can quickly look __ unfamiliar words in a digital dictionary while reading articles.,up,,,,"Phrasal verb: look up (tra cứu thông tin, từ vựng)."
+10,8,G,fill,Recorded lessons help students who missed class keep __ with the rest of the group.,up,,,,"Phrasal verb: keep up with (theo kịp bài học, tiến độ)."
+10,8,W,fill,Digital flashcards allow students to check pronunciation __ whenever they meet a new word.,instantly,,,,Bổ nghĩa cho động từ 'check' cần trạng từ: instantly (ngay lập tức).
+10,8,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'sự xao nhãng': d / i / s / t / r / a / c / t / i / o / n,distraction,,,,"distraction (n) /dɪˈstrækʃn/: sự xao nhãng, thứ gây mất tập trung."
+10,8,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'chiến lược, phương pháp': s / t / r / a / t / e / g / y",strategy,,,,"strategy (n) /ˈstrætədʒi/: chiến lược, phương pháp."
+10,8,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'tài liệu, học liệu': m / a / t / e / r / i / a / l",material,,,,"material (n) /məˈtɪəriəl/: tài liệu, học liệu."
+10,8,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'thảo luận': d / i / s / c / u / s / s,discuss,,,,discuss (v) /dɪˈskʌs/: thảo luận.
+10,8,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'sự hướng dẫn, chỉ dẫn': i / n / s / t / r / u / c / t / i / o / n",instruction,,,,"instruction (n) /ɪnˈstrʌkʃn/: sự hướng dẫn, chỉ dẫn."
+10,8,V,listen,concentrate,concentrate,,,,concentrate /ˈkɒnsntreɪt/ (v): tập trung tư tưởng.
+10,8,V,listen,communicate,communicate,,,,"communicate /kəˈmjuːnɪkeɪt/ (v): giao tiếp, trao đổi."
+10,8,V,listen,interactive,interactive,,,,interactive /ˌɪntərˈæktɪv/ (adj): có tính tương tác.
+10,8,V,listen,connection,connection,,,,"connection /kəˈnekʃn/ (n): kết nối (Internet), sự liên kết."
+10,8,V,listen,digital,digital,,,,digital /ˈdɪdʒɪtl/ (adj): kỹ thuật số.

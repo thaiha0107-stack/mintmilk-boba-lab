@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+12,1,V,mcq,"A lot of successful people had a difficult __, but they managed to overcome poverty to achieve greatness.",childhood,marriage,biography,genius,"childhood (n): tuổi thơ, thời thơ ấu (have a difficult childhood)."
+12,1,V,mcq,Albert Einstein is widely recognized as a scientific __ for his groundbreaking theory of relativity.,genius,hero,military,achievement,"genius (n): thiên tài, người xuất chúng."
+12,1,V,mcq,"In 1954, the Vietnamese army managed to __ the French troops in the historic battle of Dien Bien Phu.",defeat,attend,resign,admire,"defeat (v): đánh bại (kẻ thù, đối thủ)."
+12,1,V,mcq,"After graduating from high school, he decided to join the __ to serve and protect his country.",military,childhood,hero,marriage,"military (n, adj): quân đội, thuộc về quân sự."
+12,1,V,mcq,Walt Disney is famously known as the pioneer of the American __ film industry.,animated,animate,animation,animator,"animated (adj): (phim) hoạt hình, có sức sống."
+12,1,V,mcq,"In his newly published __, the famous actor tells the story of his own life in his own words.",autobiography,biography,biology,achievement,autobiography (n): tự truyện (do chính người đó viết); biography là tiểu sử do người khác viết.
+12,1,V,mcq,Walter Isaacson wrote a highly acclaimed __ detailing the complex life and career of Steve Jobs.,biography,autobiography,animated,childhood,biography (n): tiểu sử của một người do người khác viết.
+12,1,V,mcq,"Steve Jobs was raised by Paul and Clara, but his __ parents were Joanne Schieble and Abdulfattah Jandali.",biological,adoptive,adopted,animated,biological parents: cha mẹ ruột; adoptive parents: cha mẹ nuôi.
+12,1,V,mcq,"Because they couldn't have children naturally, they loved their __ son with all their hearts.",adopted,biological,adoptive,biographical,adopted (adj): được nhận nuôi (adopted son/child).
+12,1,V,mcq,"Due to a massive financial scandal that ruined the company's reputation, the CEO was forced to __.",resign,retire,defeat,attend,"resign (v): từ chức, nghỉ việc trước thời hạn; retire là nghỉ hưu khi đến tuổi."
+12,1,V,mcq,The whole nation mourned deeply when the beloved general __ at the age of 102.,passed away,passed out,gave up,dropped out,"pass away (phr.v): qua đời (cách nói giảm nói tránh trang trọng, tôn kính hơn 'die')."
+12,1,V,mcq,"The author decided to __ her latest novel to her mother, who had always supported her writing career.",dedicate,devote,admire,attend,dedicate sth to sb: dành tặng một tác phẩm hoặc nỗ lực cụ thể cho ai.
+12,1,V,mcq,"Under the cover of darkness, the rebel forces planned to __ a surprise attack on the military base.",carry out,pass away,drop out,bond over,Collocation: carry out an attack (tiến hành một cuộc tấn công).
+12,1,V,mcq,"When she finally received the acceptance letter from Oxford University, she was on cloud __.",nine,seven,eight,ten,"Idiom: on cloud nine (rất hạnh phúc, vui sướng)."
+12,1,V,mcq,My younger brother was __ the moon when he finally bought his dream motorcycle after years of saving.,over,above,in,on,"Idiom: over the moon (cực kỳ vui sướng, hạnh phúc)."
+12,1,W,mcq,Winning the prestigious Nobel Prize was undoubtedly the greatest __ of her long scientific career.,achievement,achieve,achievable,achiever,Sau tính từ so sánh nhất 'the greatest' cần danh từ: achievement (thành tựu).
+12,1,W,mcq,His lifelong dedication to helping the poor and homeless in the city is truly __.,admirable,admire,admiration,admirably,Sau động từ 'is' và trạng từ 'truly' cần tính từ: admirable (đáng ngưỡng mộ).
+12,1,W,mcq,The firefighter's __ action saved three young children from the burning house just in time.,heroic,hero,heroism,heroically,"Trước danh từ 'action' cần tính từ: heroic (mang tính anh hùng, quả cảm)."
+12,1,W,mcq,The couple had to go through a long legal process to complete the __ of the little girl.,adoption,adopt,adoptive,adopted,Sau mạo từ 'the' và trước 'of' cần danh từ: adoption (sự nhận nuôi).
+12,1,W,mcq,They have been going to counseling sessions for months to resolve their __ problems.,marital,marry,marriage,married,Trước danh từ 'problems' cần tính từ: marital (thuộc về hôn nhân).
+12,1,W,mcq,"Mother Teresa was globally respected for her endless __ to the sick, the poor, and the dying.",devotion,devote,devoted,devotedly,"Sau tính từ 'endless' cần danh từ: devotion (sự cống hiến, lòng tận tâm)."
+12,1,G,mcq,Marie Curie devoted her entire life __ the properties of radioactive elements despite the health risks.,to studying,to study,for studying,studying,Cấu trúc: devote sth to + V-ing/N (cống hiến cái gì cho việc gì).
+12,1,G,fill,"Because of severe financial problems, Bill Gates decided to drop __ of Harvard University.",out,,,,Phrasal verb: drop out of school/college (bỏ học giữa chừng).
+12,1,G,fill,General Vo Nguyen Giap was globally admired __ his brilliant military strategies.,for,,,,Cấu trúc: be admired for sth (được ngưỡng mộ vì điều gì).
+12,1,G,fill,The two new students quickly bonded __ their shared passion for classical music.,over,,,,Cấu trúc: bond over sth (gắn kết nhờ có chung sở thích/điểm chung).
+12,1,G,fill,"Unable to provide a good life for the baby, she made the hard choice to give him __ for adoption.",up,,,,Cụm từ cố định: give sb up for adoption (cho ai đó đi làm con nuôi).
+12,1,G,fill,"Tragically, the highly talented musician died __ a rare form of bone cancer in his thirties.",of,,,,Cấu trúc: die of + disease/cancer (qua đời vì căn bệnh gì).
+12,1,V,fill,"After graduating from high school with excellent grades, Steve Jobs __ Reed College in Oregon.",attended,,,,"attend school/college (v): đi học, theo học (chia quá khứ đơn: attended)."
+12,1,V,fill,The ancient emperor used his powerful army to __ the vast territory for over 50 years.,rule,,,,"rule (v): trị vì, cai trị."
+12,1,W,fill,"Despite being outnumbered, the soldiers fought __ to defend their homeland.",heroically,,,,"Bổ nghĩa cho động từ 'fought' cần trạng từ: heroically (một cách quả cảm, anh dũng)."
+12,1,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'thành tựu, thành tích': a / c / h / i / e / v / e / m / e / n / t",achievement,,,,"achievement (n) /əˈtʃiːvmənt/: thành tựu, thành tích đáng nể."
+12,1,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'tiểu sử (người khác viết)': b / i / o / g / r / a / p / h / y,biography,,,,biography (n) /baɪˈɒɡrəfi/: tiểu sử.
+12,1,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'cuộc hôn nhân': m / a / r / r / i / a / g / e,marriage,,,,marriage (n) /ˈmærɪdʒ/: cuộc hôn nhân.
+12,1,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'thiên tài': g / e / n / i / u / s,genius,,,,"genius (n) /ˈdʒiːniəs/: thiên tài, người xuất chúng."
+12,1,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'cống hiến, tận tâm': d / e / v / o / t / e",devote,,,,"devote (v) /dɪˈvəʊt/: cống hiến, tận tâm (devote to + V-ing)."
+12,1,V,listen,biological,biological,,,,"biological /ˌbaɪəˈlɒdʒɪkl/ (adj): (cha mẹ) ruột, thuộc sinh học."
+12,1,V,listen,childhood,childhood,,,,"childhood /ˈtʃaɪldhʊd/ (n): tuổi thơ, thời thơ ấu."
+12,1,V,listen,military,military,,,,"military /ˈmɪlətri/ (n, adj): quân đội, thuộc về quân sự."
+12,1,V,listen,admire,admire,,,,"admire /ədˈmaɪə(r)/ (v): ngưỡng mộ, khâm phục."
+12,1,V,listen,resign,resign,,,,"resign /rɪˈzaɪn/ (v): từ chức, thôi việc."

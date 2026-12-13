@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+10,5,V,mcq,Modern __ such as tablets and e-readers let students carry dozens of textbooks in a lightweight bag.,inventions,stains,buttons,processors,"invention (n): sự phát minh, sáng chế."
+10,5,V,mcq,"__ enables computers to recognise speech, recommend study materials, and solve complex tasks quickly.",Artificial intelligence,Storage space,Battery life,Power supply,artificial intelligence (AI): trí tuệ nhân tạo.
+10,5,V,mcq,"Because an __ uses screen technology similar to printed ink, reading long chapters feels gentler on the eyes.",e-reader,processor,appliance,battery,e-reader (n): máy đọc sách điện tử.
+10,5,V,mcq,__ allows designers to turn digital models into physical three-dimensional objects layer by layer.,3D printing,Storage space,RAM,Screen brightness,3D printing (n.phr): công nghệ in 3D.
+10,5,V,mcq,Scientists are testing __ buses equipped with sensors and cameras so they can navigate routes without a human driver.,driverless,bulky,fragile,repetitive,"driverless (adj): không người lái, tự hành."
+10,5,V,mcq,Physical parts of a computer that you can touch—such as the keyboard and circuit board—are called __.,hardware,software,applications,programs,hardware (n): phần cứng máy tính (bộ phận vật lý hữu hình).
+10,5,V,mcq,"If your phone has limited __, you may need to back up photos to the cloud before recording long videos.",storage space,battery life,power cord,sound quality,storage space (n.phr): dung lượng lưu trữ.
+10,5,V,mcq,"A __ gadget can serve multiple purposes, from taking notes and sketching to joining video classes.",versatile,bulky,broken,useless,"versatile (adj): đa năng, linh hoạt nhiều công dụng."
+10,5,V,mcq,Early computers took up entire rooms and were far too __ to carry around on a daily basis.,bulky,portable,convenient,wireless,"bulky (adj): cồng kềnh, to lớn khó di chuyển (trái nghĩa với portable)."
+10,5,W,mcq,Thomas Edison is celebrated as a famous __ whose practical creations transformed modern daily life.,inventor,invent,invention,inventively,Sau tính từ 'famous' cần danh từ chỉ người: inventor (nhà phát minh).
+10,5,W,mcq,Designing a clever new prototype requires both technical skill and strong __.,creativity,create,creative,creatively,Sau tính từ 'strong' cần danh từ: creativity (óc sáng tạo).
+10,5,W,mcq,"This lightweight learning app is especially __ for beginners who want short, guided lessons.",suitable,suit,suitability,suitably,Sau động từ 'is' và trạng từ 'especially' cần tính từ: suitable (phù hợp).
+10,5,W,mcq,A broken cable with exposed wires is completely __ and should be replaced right away.,useless,useful,usefully,usefulness,useless (adj): vô dụng (ngữ cảnh cáp bị hỏng hở dây).
+10,5,V,mcq,"Alexander Graham Bell __ the telephone, whereas Marie Curie __ the radioactive element radium.",invented / discovered,discovered / invented,created / invented,measured / invented,invent (tạo ra cái mới chưa từng tồn tại) vs. discover (phát hiện thứ có sẵn trong tự nhiên).
+10,5,V,mcq,"A digital thermometer is a compact __, whereas a washing machine is a household __.",device / appliance,appliance / device,equipment / device,tool / equipment,device (thiết bị điện tử nhỏ gọn) vs. appliance (thiết bị điện gia dụng trong nhà).
+10,5,V,mcq,"The robotics lab has modern __, including several sensors and testing __.",equipment / devices,equipment / equipments,devices / equipments,devices / device,equipment là danh từ không đếm được (không thêm 's'); device là danh từ đếm được (devices).
+10,5,V,mcq,Reference libraries and experienced mentors provide __ guidance for students building science models.,invaluable,valueless,worthless,costly,"invaluable (adj): vô giá, cực kỳ hữu ích không thể đong đếm (nghĩa tích cực)."
+10,5,V,mcq,"First, __ the design program on your laptop; then, __ your account settings and preferences.",install / set up,set up / install,charge / install,measure / set up,install (cài đặt phần mềm vào máy) vs. set up (thiết lập tài khoản/cấu hình).
+10,5,V,mcq,Researchers must __ careful experiments before concluding that a new battery design is safe.,carry out,turn down,put off,take after,Cụm từ cố định: carry out / conduct / do an experiment (tiến hành thí nghiệm).
+10,5,V,mcq,Many modern electric vehicles __ rechargeable batteries instead of petrol.,run on,look into,fall behind,put away,Phrasal verb: run on electricity/solar energy (chạy bằng điện/năng lượng mặt trời).
+10,5,V,mcq,"With a smart remote, you can turn on the lights __ a button without walking across the room.",at the touch of,in the way of,on behalf of,for the sake of,"Idiom: at the touch of a button (chỉ với một nút chạm, rất nhanh chóng và dễ dàng)."
+10,5,V,mcq,"If the classroom projector __ during the talk, we can share the slides on our laptops instead.",breaks down,looks up,gives up,runs out,"Phrasal verb: break down (hỏng hóc, ngừng hoạt động — dùng cho máy móc)."
+10,5,V,fill,Remember to __ your e-reader overnight so it does not run out of power during the trip.,charge,,,,charge (v): sạc pin (charge the battery/e-reader).
+10,5,V,fill,A faster __ helps a computer execute instructions and calculations more rapidly.,processor,,,,processor (n): bộ vi xử lý.
+10,5,V,fill,Smart home devices are steadily gaining __ among families looking for comfort.,popularity,,,,"Cụm từ cố định: gain popularity (trở nên phổ biến, được ưa chuộng)."
+10,5,G,fill,Artificial intelligence is widely applied __ medicine to help doctors spot patterns in scans.,to,,,,Cấu trúc: apply sth to sth (ứng dụng cái gì vào lĩnh vực gì).
+10,5,G,fill,Students can benefit __ educational apps that offer interactive quizzes and instant feedback.,from,,,,Cấu trúc: benefit from sth (hưởng lợi từ cái gì).
+10,5,G,fill,Many modern inventions are based __ scientific principles discovered in earlier decades.,on,,,,Cấu trúc: be based on sth (dựa trên cái gì).
+10,5,G,fill,Video conferencing lets teammates collaborate on a project __ long distances.,over,,,,Cụm giới từ: over long distances (qua khoảng cách xa).
+10,5,W,fill,Clear __ helps team members share ideas smoothly during a group project.,communication,,,,communication (n): sự giao tiếp (danh từ làm chủ ngữ sau tính từ 'Clear').
+10,5,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'phòng thí nghiệm': l / a / b / o / r / a / t / o / r / y,laboratory,,,,laboratory (n) /ləˈbɒrətri/: phòng thí nghiệm.
+10,5,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'nhỏ gọn, dễ mang theo': p / o / r / t / a / b / l / e",portable,,,,"portable (adj) /ˈpɔːtəbl/: nhỏ gọn, dễ mang theo."
+10,5,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'đa năng, linh hoạt': v / e / r / s / a / t / i / l / e",versatile,,,,"versatile (adj) /ˈvɜːsətaɪl/: đa năng, linh hoạt nhiều công dụng."
+10,5,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'tiện lợi, thuận tiện': c / o / n / v / e / n / i / e / n / t",convenient,,,,"convenient (adj) /kənˈviːniənt/: tiện lợi, thuận tiện."
+10,5,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'vết bẩn, vết ố': s / t / a / i / n",stain,,,,"stain (n) /steɪn/: vết bẩn, vết ố (clean up stains)."
+10,5,V,listen,experiment,experiment,,,,"experiment /ɪkˈsperɪmənt/ (n, v): cuộc thí nghiệm / làm thí nghiệm."
+10,5,V,listen,device,device,,,,"device /dɪˈvaɪs/ (n): thiết bị, dụng cụ công nghệ."
+10,5,V,listen,effective,effective,,,,effective /ɪˈfektɪv/ (adj): có hiệu quả.
+10,5,V,listen,measure,measure,,,,measure /ˈmeʒə(r)/ (v): đo lường.
+10,5,V,listen,display,display,,,,"display /dɪˈspleɪ/ (v, n): hiển thị, trưng bày / màn hình hiển thị."

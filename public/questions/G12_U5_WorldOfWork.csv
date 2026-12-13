@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+12,5,V,mcq,"Last month, I spotted a job __ at a small coffee shop near my school.",vacancy,bonus,shift,salary,vacancy (n): vị trí công việc còn trống.
+12,5,V,mcq,My uncle receives a fixed monthly __ as a bank accountant.,salary,wage,bonus,tip,salary (n): tiền lương cố định trả theo tháng/năm; wage là tiền công trả theo giờ/ngày/tuần.
+12,5,V,mcq,The __ thanked all his staff for their hard work during the year.,employer,employee,applicant,accountant,"employer (n): chủ doanh nghiệp, người sử dụng lao động; employee là nhân viên."
+12,5,V,mcq,"Over 100 applicants sent in their CVs, and five shortlisted __ were invited for interviews.",candidates,employers,supervisors,reviewers,candidate (n): ứng viên tiềm năng đã qua vòng sơ loại để vào phỏng vấn.
+12,5,V,mcq,Supermarkets often hire __ staff only during peak holidays like Tet.,casual,nine-to-five,unpaid,repetitive,"casual (adj): làm theo thời vụ, tạm thời, không cố định lịch."
+12,5,V,mcq,Being an air traffic controller is a very __ job that requires constant focus.,stressful,stressed,rewarding,flexible,stressful (adj): gây ra căng thẳng (mô tả bản chất công việc); stressed mô tả cảm xúc con người.
+12,5,V,mcq,"Volunteer teaching is unpaid, yet it feels deeply __ because you help others.",rewarding,well-paid,repetitive,casual,"rewarding (adj): xứng đáng, mang lại giá trị tinh thần và cảm giác hài lòng."
+12,5,V,mcq,Working too many night shifts may __ with your revision for the final exam.,interfere,interrupt,supervise,recruit,"interfere with sth: cản trở, ảnh hưởng tiêu cực đến việc gì."
+12,5,V,mcq,My grandfather will __ next year when he turns sixty-two.,retire,resign,recruit,vacate,retire (v): nghỉ hưu khi đến tuổi quy định; resign là chủ động từ chức/thôi việc.
+12,5,V,mcq,"A software engineer's job is very __, so they earn a high income.",well-paid,unpaid,casual,repetitive,well-paid (adj): được trả lương cao.
+12,5,V,mcq,New staff will receive __ training during their first two weeks at the company.,on-the-job,nine-to-five,part-time,well-paid,"on-the-job training: đào tạo tại chỗ, ngay trong lúc đang làm việc."
+12,5,V,mcq,"During the summer holiday, Minh worked at a restaurant to __ and earn extra money.",wait on tables,meet a deadline,call it a day,learn the ropes,"wait on tables (v.phr): phục vụ đồ ăn, thức uống tại bàn ở nhà hàng."
+12,5,V,mcq,"In the future, I hope to __ my mother's footsteps and become a doctor.",follow in,stand out,take on,carry out,"Idiom: follow in someone's footsteps (nối nghiệp, theo bước truyền thống gia đình)."
+12,5,V,mcq,Having relevant internship experience helps your CV __ from other applicants.,stand out,put off,call off,carry out,Phrasal verb: stand out from (nổi bật hơn so với những người khác).
+12,5,V,mcq,"With the rising cost of living, many part-time workers struggle to __.",make ends meet,learn the ropes,call it a day,wait on tables,Idiom: make ends meet (kiếm đủ tiền trang trải cuộc sống).
+12,5,W,mcq,Over 50 __ sent their CVs for the summer internship at the tech firm.,applicants,apply,application,applicable,Sau số đếm 'Over 50' cần danh từ số nhiều chỉ người: applicants (ứng viên nộp đơn).
+12,5,W,mcq,Our company is looking for __ students to join the summer marketing team.,enthusiastic,enthusiasm,enthusiast,enthusiastically,"Trước danh từ 'students' cần tính từ: enthusiastic (nhiệt huyết, hào hứng)."
+12,5,W,mcq,Many young workers prefer jobs that offer __ in working hours.,flexibility,flexible,flexibly,inflexible,Sau động từ 'offer' cần danh từ làm tân ngữ: flexibility (sự linh hoạt).
+12,5,W,mcq,She works under the direct __ of the store manager during her probation.,supervision,supervise,supervisor,supervisory,Sau tính từ 'direct' và trước 'of' cần danh từ: supervision (sự giám sát).
+12,5,W,mcq,Having formal __ in finance makes it much easier to find a good job.,qualifications,qualify,qualified,unqualified,"Sau tính từ 'formal' cần danh từ: qualifications (bằng cấp, chứng chỉ chuyên môn)."
+12,5,W,mcq,Doing the same factory task all day is boring because of its constant __.,repetition,repeat,repetitive,repeatedly,Sau tính từ 'constant' cần danh từ: repetition (sự lặp đi lặp lại).
+12,5,G,mcq,Candidates can submit their application forms online or __ at the front desk.,in person,on duty,at work,by hand,"Cụm giới từ: in person (trực tiếp, gặp mặt trực tiếp)."
+12,5,G,fill,I am writing to apply __ the part-time position of teaching assistant.,for,,,,Cấu trúc: apply for a job/position (nộp đơn ứng tuyển vào vị trí nào).
+12,5,G,fill,"As a shop assistant, you will be responsible __ greeting customers.",for,,,,Cấu trúc: be responsible for + V-ing/Noun (chịu trách nhiệm cho việc gì).
+12,5,G,fill,Please attach your CV __ this email before Friday afternoon.,to,,,,Cấu trúc: attach sth to an email/letter (đính kèm cái gì vào email/thư).
+12,5,G,fill,Your past experience as a club leader is very relevant __ this role.,to,,,,"Cấu trúc: be relevant to sth (có liên quan, phù hợp với cái gì)."
+12,5,G,fill,Good waiters know how to deal __ difficult customers calmly.,with,,,,"Phrasal verb: deal with customers/complaints (xử lý, giải quyết khách hàng/khiếu nại)."
+12,5,V,fill,All employees received a generous __ at the end of the year for their hard work.,bonus,,,,bonus (n): tiền thưởng ngoài lương.
+12,5,V,fill,"Before the big deadline, the team had to work __ until 9 p.m.",overtime,,,,"work overtime: làm thêm giờ, tăng ca."
+12,5,V,fill,Nurses and doctors often have to work night __ at the hospital.,shifts,,,,work night shifts: làm ca đêm.
+12,5,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'nhân viên kế toán': a / c / c / o / u / n / t / a / n / t,accountant,,,,accountant (n) /əˈkaʊntənt/: nhân viên kế toán.
+12,5,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'lặp đi lặp lại, đơn điệu': r / e / p / e / t / i / t / i / v / e",repetitive,,,,"repetitive (adj) /rɪˈpetətɪv/: lặp đi lặp lại, đơn điệu."
+12,5,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'vị trí công việc còn trống': v / a / c / a / n / c / y,vacancy,,,,vacancy (n) /ˈveɪkənsi/: vị trí công việc còn trống.
+12,5,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'tuyển mộ, chiêu mộ nhân sự': r / e / c / r / u / i / t",recruit,,,,"recruit (v) /rɪˈkruːt/: tuyển mộ, chiêu mộ nhân sự."
+12,5,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'giám sát, quản lý trực tiếp': s / u / p / e / r / v / i / s / e",supervise,,,,"supervise (v) /ˈsuːpəvaɪz/: giám sát, quản lý trực tiếp."
+12,5,V,listen,qualification,qualification,,,,"qualification /ˌkwɒlɪfɪˈkeɪʃn/ (n): bằng cấp, trình độ chuyên môn."
+12,5,V,listen,challenging,challenging,,,,"challenging /ˈtʃælɪndʒɪŋ/ (adj): đầy thách thức, đòi hỏi nỗ lực."
+12,5,V,listen,rewarding,rewarding,,,,"rewarding /rɪˈwɔːdɪŋ/ (adj): xứng đáng, mang lại cảm giác hài lòng."
+12,5,V,listen,relevant,relevant,,,,"relevant /ˈreləvənt/ (adj): có liên quan, phù hợp."
+12,5,V,listen,interfere,interfere,,,,"interfere /ˌɪntəˈfɪə(r)/ (v): can thiệp, gây cản trở."

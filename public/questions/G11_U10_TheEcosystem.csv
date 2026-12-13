@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+11,10,V,mcq,"Rich __ makes a tropical forest far more resilient to diseases, droughts, and climate shocks.",biodiversity,hunting,delta,pangolin,biodiversity (n): đa dạng sinh học.
+11,10,V,mcq,"Because it is hunted illegally for its keratin scales, the Sunda __ is now critically endangered.",pangolin,mangrove,wetland,coral reef,pangolin (n): con tê tê (loài quý hiếm có nguy cơ tuyệt chủng).
+11,10,V,mcq,Dense coastal __ forests in the Mekong Delta absorb storm surges and protect villages from erosion.,mangrove,mammal,organism,delta,"mangrove (n): cây đước, rừng ngập mặn."
+11,10,V,mcq,Removing top predators such as wolves or sharks can seriously upset the entire __.,food chain,national park,natural resource,nature reserve,food chain (np): chuỗi thức ăn.
+11,10,V,mcq,U Minh Thuong is a famous flooded __ ecosystem that stores freshwater and shelters rare water birds.,wetland,mammal,hunting,survival,wetland (n): vùng đất ngập nước.
+11,10,V,mcq,Draining marshes for farmland destroys the natural __ of migratory cranes and wetland otters.,habitat,delta,organism,species,habitat (môi trường sống cụ thể của một loài) vs. environment (môi trường nói chung).
+11,10,V,mcq,"Cat Tien National Park boasts remarkable __, including wild elephants, gibbons, and crocodiles.",fauna,flora,mangrove,wetland,fauna (hệ động vật) vs. flora (hệ thực vật).
+11,10,V,mcq,"Unlike dinosaurs, which became __ millions of years ago, pangolins can still be saved if we act now.",extinct,rare,endangered,native,extinct (đã tuyệt chủng hoàn toàn) vs. endangered (đang có nguy cơ tuyệt chủng).
+11,10,V,mcq,Armed forest rangers patrol the reserve day and night to stop illegal wildlife __.,poaching,conservation,restoration,survival,poaching (săn trộm bất hợp pháp động vật quý hiếm) vs. hunting (săn bắn nói chung).
+11,10,V,mcq,"Sunlight, clean water, and oxygen are essential for all __ organisms on Earth.",living,alive,lively,lived,living đứng trước danh từ (living organisms); alive đứng sau động từ to be / linking verb.
+11,10,V,mcq,Introducing __ weeds from overseas can crowd out native plants and harm local wildlife.,invasive,native,rare,endangered,invasive (loài ngoại lai xâm hại) vs. native (loài bản địa).
+11,10,V,mcq,"Although the storm __ part of the mangrove belt, the trees are already growing new shoots.",damaged,destroyed,wiped out,extinguished,damage (làm hư hại một phần có thể phục hồi) vs. destroy (phá hủy hoàn toàn).
+11,10,V,mcq,"Without urgent anti-poaching laws, several rare pangolin species may soon __.",go the way of the dodo,nip it in the bud,walk on thin ice,play a vital role,"Idiom: go the way of the dodo (tuyệt chủng hoàn toàn, biến mất vĩnh viễn)."
+11,10,V,mcq,"By draining coastal marshes for luxury resorts, developers are __ ahead of stronger typhoons.",walking on thin ice,going the way of the dodo,breaking down,feeding on,"Idiom: walk on thin ice (đang ở tình thế cực kỳ nguy hiểm, mong manh)."
+11,10,V,mcq,Forest rangers use satellite alerts to __ illegal logging __ before whole valleys are cleared.,nip / in the bud,wipe / out,cut / down,die / out,Idiom: nip something in the bud (ngăn chặn ngay từ trong trứng nước).
+11,10,W,mcq,Dedicated __ are collaborating with coastal communities to remove ghost nets from coral reefs.,conservationists,conserve,conservative,conservation,Chủ ngữ số nhiều chỉ người: conservationists (các nhà bảo tồn).
+11,10,W,mcq,Slash-and-burn farming has caused the widespread __ of ancient tropical rainforests.,destruction,destroy,destructive,destructively,Sau 'the widespread' cần danh từ: destruction (sự phá hủy).
+11,10,W,mcq,Maintaining __ balance ensures that no single predator or plant species overwhelms the forest.,ecological,ecology,ecologist,ecologically,Trước danh từ 'balance' cần tính từ: ecological balance (cân bằng sinh thái).
+11,10,W,mcq,Illegal ivory poaching has pushed several rhino subspecies to the brink of __.,extinction,extinct,extinguish,extinctive,Sau giới từ 'of' cần danh từ: extinction (sự tuyệt chủng).
+11,10,W,mcq,Scientists counted fewer than fifty __ individuals of the rare golden-headed langur on Cat Ba Island.,surviving,survive,survival,survivor,Trước danh từ 'individuals' cần tính từ phân từ: surviving (còn sống sót).
+11,10,G,mcq,Uncontrolled wildfires can __ entire forest habitats in just a few windy days.,wipe out,depend on,feed on,break down,"Phrasal verb: wipe out (xóa sổ, tiêu diệt hoàn toàn)."
+11,10,G,mcq,Soil bacteria and fungi __ fallen leaves and return vital minerals to the forest floor.,break down,die out,cut down,wipe out,Phrasal verb: break down (phân hủy chất hữu cơ).
+11,10,V,fill,Overfishing shark populations can severely __ the marine food chain and harm reef health.,disrupt,,,,Collocation: disrupt the food chain (làm gián đoạn chuỗi thức ăn).
+11,10,V,fill,Governments around the world have agreed to __ new marine reserves to protect ocean biodiversity.,establish,,,,Collocation: establish nature/marine reserves (thành lập các khu bảo tồn).
+11,10,V,fill,Many forest elephants are suffering severe __ loss as highways slice through their migration routes.,habitat,,,,Collocation: suffer habitat loss (chịu cảnh mất môi trường sống).
+11,10,V,fill,Coastal wetlands play a vital __ in filtering polluted water and absorbing floodwaters.,role,,,,Collocation: play a vital role in (đóng vai trò thiết yếu trong).
+11,10,G,fill,"Giant pandas primarily feed __ fresh bamboo shoots, while sea otters eat sea urchins and crabs.",on,,,,Phrasal verb: feed on (ăn thức ăn chính của động vật).
+11,10,G,fill,Cuc Phuong National Park is home __ ancient thousand-year-old trees and rare primates.,to,,,,Cụm từ cố định: be home to (là nơi sinh sống của).
+11,10,G,fill,"Because of rampant deforestation, fewer than 200 Indochinese tigers survive __ the wild today.",in,,,,Cụm giới từ: in the wild (trong môi trường tự nhiên hoang dã).
+11,10,W,fill,Tropical wetlands are among the most biologically __ habitats on the planet.,diverse,,,,Sau trạng từ 'biologically' cần tính từ: diverse (đa dạng).
+11,10,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'đa dạng sinh học': b / i / o / d / i / v / e / r / s / i / t / y,biodiversity,,,,biodiversity (n) /ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/: đa dạng sinh học.
+11,10,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'hệ sinh thái': e / c / o / s / y / s / t / e / m,ecosystem,,,,ecosystem (n) /ˈiː.kəʊˌsɪs.təm/: hệ sinh thái.
+11,10,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'con tê tê': p / a / n / g / o / l / i / n,pangolin,,,,pangolin (n) /ˈpæŋ.ɡə.lɪn/: con tê tê.
+11,10,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'có nguy cơ tuyệt chủng': e / n / d / a / n / g / e / r / e / d,endangered,,,,endangered (adj) /ɪnˈdeɪn.dʒəd/: có nguy cơ tuyệt chủng.
+11,10,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'sinh vật, cơ thể sống': o / r / g / a / n / i / s / m",organism,,,,"organism (n) /ˈɔː.ɡən.ɪ.zəm/: sinh vật, cơ thể sống."
+11,10,V,listen,conservation,conservation,,,,conservation /ˌkɒn.səˈveɪ.ʃən/ (n): sự bảo tồn.
+11,10,V,listen,survival,survival,,,,"survival /səˈvaɪ.vəl/ (n): sự sống còn, sự sinh tồn."
+11,10,V,listen,mammal,mammal,,,,mammal /ˈmæm.əl/ (n): động vật có vú.
+11,10,V,listen,wildlife,wildlife,,,,wildlife /ˈwaɪld.laɪf/ (n): động thực vật hoang dã.
+11,10,V,listen,restore,restore,,,,"restore /rɪˈstɔːr/ (v): phục hồi, tái tạo hệ sinh thái."

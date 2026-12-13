@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+11,1,V,mcq,The doctor decided to prescribe a course of __ to help my body kill the harmful bacteria.,antibiotics,nutrients,ingredients,viruses,antibiotic (n): thuốc kháng sinh (dùng tiêu diệt vi khuẩn).
+11,1,V,mcq,"Because Covid-19 is caused by a __, taking antibiotics will not help you recover from it.",virus,germ,bacteria,nutrient,virus (n): vi-rút (kháng sinh không tiêu diệt được vi-rút).
+11,1,V,mcq,"Unlike viruses, __ are living organisms that can be effectively destroyed by antibiotics.",bacteria,muscles,diseases,treatments,"bacteria (n): vi khuẩn (sinh vật đơn bào, có thể chữa bằng kháng sinh)."
+11,1,V,mcq,"Due to advancements in modern medicine, the life __ in Vietnam has increased significantly.",expectancy,expectation,regularity,organism,"life expectancy (n): tuổi thọ trung bình, kỳ vọng sống."
+11,1,V,mcq,"Before suggesting any medical treatment, the doctor needs to __ the patient carefully.",examine,infect,energise,balance,"examine (v): kiểm tra, thăm khám y tế."
+11,1,V,mcq,"After eating stale seafood at the local market, she suffered from severe food __.",poisoning,illness,disease,infection,food poisoning (n): ngộ độc thực phẩm.
+11,1,V,mcq,Wash your hands thoroughly with soap to remove any invisible __ that might cause infections.,germs,organisms,illnesses,muscles,"germ (n): vi trùng, mầm bệnh nói chung."
+11,1,V,mcq,The patient was diagnosed with a rare heart __ that requires long-term medical care.,disease,illness,poisoning,fitness,"disease (n): bệnh lý cụ thể, có nguyên nhân y khoa rõ ràng (heart disease)."
+11,1,V,mcq,"She missed three days of school due to a sudden __, but she is feeling much better now.",illness,disease,treatment,nutrient,"illness (n): cảm giác ốm đau, tình trạng sức khỏe không tốt nói chung."
+11,1,V,mcq,"Instead of eating out, my mom usually searches for a healthy __ online to cook dinner at home.",recipe,treatment,ingredient,nutrient,recipe (n): công thức nấu ăn.
+11,1,V,mcq,Green vegetables and nuts contain essential __ that protect the body against aging.,nutrients,organisms,recipes,treatments,nutrient (n): chất dinh dưỡng.
+11,1,V,mcq,"To lose weight safely, you need to __ on fast food and sugary drinks.",cut down,give up,work out,stay up,Phrasal verb: cut down on sth (cắt giảm khối lượng/số lượng).
+11,1,V,mcq,"After years of coughing, he finally decided to __ smoking to protect his lungs.",give up,work out,cut down,suffer from,Phrasal verb: give up + V-ing/N (từ bỏ thói quen xấu).
+11,1,V,mcq,"Many teenagers often __ late to play video games, which is extremely bad for their brain.",stay up,take up,work out,give up,stay up late: thức khuya.
+11,1,V,mcq,"To prepare for the marathon, he goes to the gym to __ every afternoon.",work out,cut down on,stay up late,suffer from,"work out (phr.v): tập thể dục, rèn luyện thể lực."
+11,1,V,mcq,Listening to classical music before bedtime is a great method to __ stress after work.,relieve,increase,expect,suffer,Collocation: relieve / reduce stress (giảm bớt căng thẳng).
+11,1,W,mcq,"The Covid-19 variant is highly __, so everyone must wear a mask in public places.",infectious,infect,infection,infectiously,"Sau 'is highly' cần tính từ: infectious (có tính lây nhiễm, dễ lây lan)."
+11,1,W,mcq,"Fortunately, the disease was discovered early, making it easily __ with modern medicine.",treatable,treat,treatment,untreated,treatable (adj): có thể chữa trị được.
+11,1,W,mcq,A healthy breakfast will __ your body and give you enough power for the whole morning.,energise,energy,energetic,energetically,Sau 'will' cần động từ nguyên mẫu: energise (tiếp năng lượng).
+11,1,W,mcq,Doing weightlifting is a common way to __ your muscles and bones.,strengthen,strength,strong,strongly,"Sau 'to' cần động từ nguyên mẫu: strengthen (củng cố, làm cho mạnh lên)."
+11,1,W,mcq,"Because she hasn't exercised for months, she feels completely __ to join the hiking trip.",unfit,fit,fitness,fitly,"unfit (adj): không đủ sức khỏe, không thích hợp."
+11,1,W,mcq,Keeping a __ diet means you eat a variety of foods in the right proportions.,balanced,balance,balancing,balancer,"balanced diet: chế độ ăn uống cân bằng, điều độ."
+11,1,V,fill,Doing star jumps and squats can help you __ muscle and improve physical strength.,build,,,,Collocation: build muscle (xây dựng cơ bắp).
+11,1,V,fill,"If you want to keep fit, you should __ regular exercise rather than sitting all day.",take,,,,Collocation: take regular exercise (tập thể dục đều đặn).
+11,1,V,fill,"My grandfather is almost 80 years old, but he is still full of __ and jogs every morning.",energy,,,,Collocation: be full of energy (tràn đầy năng lượng/sức sống).
+11,1,V,fill,"To make this traditional soup, you will need fresh herbs, which are the key __.",ingredients,,,,"ingredient (n): thành phần, nguyên liệu trong món ăn."
+11,1,G,fill,"She has been suffering __ frequent headaches recently, so she should see a doctor.",from,,,,Phrasal verb: suffer from + N (chịu đựng căn bệnh/tình trạng nào đó).
+11,1,G,fill,Staying up late frequently is extremely unhealthy __ your brain and memory.,for,,,,Cấu trúc: be healthy / unhealthy for sb/sth (tốt / có hại cho ai/cái gì).
+11,1,W,fill,He visits the dentist __ every six months to ensure his teeth stay healthy.,regularly,,,,Bổ nghĩa cho động từ 'visits' cần trạng từ: regularly (một cách đều đặn).
+11,1,W,fill,Consuming too much fast food and eating __ can lead to obesity and heart problems.,unhealthily,,,,Bổ nghĩa cho động từ 'eating' cần trạng từ: unhealthily (một cách thiếu lành mạnh).
+11,1,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'thuốc kháng sinh': a / n / t / i / b / i / o / t / i / c,antibiotic,,,,antibiotic (n) /ˌæntibaɪˈɒtɪk/: thuốc kháng sinh.
+11,1,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'sự nhiễm trùng, lây nhiễm': i / n / f / e / c / t / i / o / n",infection,,,,"infection (n) /ɪnˈfekʃn/: sự lây nhiễm, nhiễm trùng."
+11,1,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'sinh vật, thực thể sống': o / r / g / a / n / i / s / m",organism,,,,"organism (n) /ˈɔːɡənɪzəm/: sinh vật, thực thể sống."
+11,1,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'phương pháp điều trị': t / r / e / a / t / m / e / n / t,treatment,,,,"treatment (n) /ˈtriːtmənt/: phương pháp điều trị, sự điều trị."
+11,1,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'cơ bắp': m / u / s / c / l / e,muscle,,,,muscle (n) /ˈmʌsl/: cơ bắp.
+11,1,V,listen,bacteria,bacteria,,,,bacteria /bækˈtɪəriə/ (n): vi khuẩn.
+11,1,V,listen,examine,examine,,,,"examine /ɪɡˈzæmɪn/ (v): kiểm tra, thăm khám y tế."
+11,1,V,listen,fitness,fitness,,,,"fitness /ˈfɪtnəs/ (n): tình trạng sung sức, sự khỏe khoắn về thể chất."
+11,1,V,listen,strength,strength,,,,"strength /streŋθ/ (n): sức mạnh, sức lực."
+11,1,V,listen,energetic,energetic,,,,"energetic /ˌenəˈdʒetɪk/ (adj): tràn đầy năng lượng, năng nổ."

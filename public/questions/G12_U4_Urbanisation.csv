@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+12,4,V,mcq,__ is the process by which more and more people leave the countryside to live in cities.,Urbanisation,Agriculture,Population,Neighbourhood,urbanisation (n): quá trình đô thị hóa.
+12,4,V,mcq,"Because of the lack of jobs, many young people are leaving __ areas to find work in big cities.",rural,high-rise,overcrowded,comfortable,"rural (adj): thuộc về nông thôn, vùng quê."
+12,4,V,mcq,The local __ are very happy because the city has just built a new park in the area.,residents,planners,statistics,complaints,resident (n): cư dân sống tại một khu vực cụ thể.
+12,4,V,mcq,"Due to the lack of land in the city center, people tend to live in __ buildings.",high-rise,colonial,rural,reliable,high-rise buildings: các tòa nhà cao tầng.
+12,4,V,mcq,Public transport is always __ during the morning; there is almost no space to stand.,overcrowded,gradual,rapid,colonial,"overcrowded (adj): quá đông đúc, chật chội."
+12,4,V,mcq,Houses in the downtown area are too expensive; most young workers cannot __ them.,afford,expand,decrease,complain,afford (v): có đủ khả năng chi trả.
+12,4,V,mcq,"The old post office, built by the French in the 19th century, is a beautiful piece of __ architecture.",colonial,rural,overcrowded,high-rise,colonial (adj): thuộc về thời kỳ thuộc địa.
+12,4,V,mcq,Many university graduates move to the capital city to __ better job opportunities.,seek,afford,reduce,extend,"seek (v): tìm kiếm (công việc, cơ hội, giải pháp)."
+12,4,V,mcq,"Only a __ of the country is allowed to vote in the national elections, though expats can legally live here.",citizen,resident,planner,neighbour,citizen (n): công dân (có quốc tịch và quyền hợp pháp); resident là cư dân sinh sống tại địa phương.
+12,4,V,mcq,A significant __ of the city's budget is allocated to improving urban infrastructure.,proportion,rate,statistic,growth,proportion (n): tỷ lệ phần trăm của một phần so với tổng thể; rate chỉ tốc độ/tỷ lệ thay đổi.
+12,4,V,mcq,The urbanisation __ has accelerated significantly since the government opened new industrial zones.,rate,proportion,statistic,condition,urbanisation rate: tốc độ/tỷ lệ đô thị hóa (chỉ sự thay đổi theo thời gian).
+12,4,V,mcq,The city council plans to __ the subway line to connect the new airport terminal to the center.,extend,expand,increase,afford,"extend (v): kéo dài về chiều dài, tuyến đường hoặc thời gian; expand là mở rộng quy mô/diện tích."
+12,4,V,mcq,The municipal government has decided to __ the city's boundaries to accommodate the growing population.,expand,extend,prolong,urbanise,"expand (v): mở rộng về kích cỡ, quy mô, diện tích."
+12,4,V,mcq,People should use public transport more often to __ traffic jams and air pollution.,reduce,decrease,drop,fall,reduce (v): chủ đích cắt giảm thứ gì đó (reduce traffic jams).
+12,4,V,mcq,The population of the provincial mining town began to __ drastically after the coal reserves ran out.,decrease,reduce,expand,extend,decrease (v): tự giảm đi về số lượng/mức độ (nội động từ).
+12,4,V,mcq,I would like to __ a complaint about the poor customer service at your store.,make,do,have,take,"Collocation: make a complaint (about sth): phàn nàn, khiếu nại về việc gì."
+12,4,V,mcq,It took the city council three weeks to __ to the residents' complaints about the broken streetlights.,respond,answer,talk,make,Collocation: respond to a complaint (phản hồi lại lời phàn nàn).
+12,4,W,mcq,"The government plans to __ this rural area by building new roads, schools, and hospitals.",urbanise,urbanisation,urban,urbanised,Sau 'plans to' cần động từ nguyên mẫu: urbanise (đô thị hóa).
+12,4,W,mcq,"The rapid __ of the city has caused some environmental problems, such as water pollution.",expansion,expand,expandable,expanded,Sau tính từ 'rapid' và trước 'of' cần danh từ: expansion (sự mở rộng).
+12,4,W,mcq,"To maintain peace and quiet, heavy trucks are strictly banned from driving through __ areas.",residential,resident,reside,residence,Trước danh từ 'areas' cần tính từ: residential areas (khu dân cư).
+12,4,W,mcq,"The __ of the local train service is questionable, as technical delays happen almost every day.",reliability,rely,reliable,reliably,Sau mạo từ 'The' và trước 'of' cần danh từ: reliability (độ tin cậy).
+12,4,W,mcq,"The apartment is __ located near the central train station, making the daily commute easy.",conveniently,convenient,convenience,inconveniences,Trước phân từ 'located' cần trạng từ: conveniently (một cách tiện lợi).
+12,4,V,fill,It is better to avoid driving during __ hour if you do not want to get stuck on the road.,rush,,,,rush hour (n.phr): giờ cao điểm.
+12,4,V,fill,I am sorry I am late for the meeting; I was stuck in a terrible traffic __.,jam,,,,traffic jam (n.phr): tình trạng ùn tắc giao thông.
+12,4,V,fill,I went to the __ store at midnight to buy some milk and bread.,convenience,,,,convenience store: cửa hàng tiện lợi.
+12,4,V,fill,"After a hard day at work, she enjoys simple __ activities like reading or gardening.",leisure,,,,"leisure activities: các hoạt động giải trí, thư giãn."
+12,4,V,fill,Providing clean water will greatly improve the __ conditions of people in the slums.,living,,,,living conditions: điều kiện sống.
+12,4,G,fill,"In this modern city, you can find a coffee shop __ every corner.",on,,,,"Idiom: on every corner (ở khắp mọi nơi, rất phổ biến)."
+12,4,G,fill,"__ present, more than 50% of the world's population lives in urban areas.",At,,,,Cụm giới từ: at present (vào thời điểm hiện tại).
+12,4,G,fill,Many newcomers have a serious problem __ the fast pace and constant noise of city life.,with,,,,Cấu trúc: have a problem with sth (có vấn đề với cái gì).
+12,4,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'khu phố, khu vực lân cận': n / e / i / g / h / b / o / u / r / h / o / o / d",neighbourhood,,,,"neighbourhood (n) /ˈneɪbəhʊd/: khu vực lân cận, khu phố."
+12,4,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'tình trạng thất nghiệp': u / n / e / m / p / l / o / y / m / e / n / t,unemployment,,,,unemployment (n) /ˌʌnɪmˈplɔɪmənt/: tình trạng thất nghiệp.
+12,4,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'lời phàn nàn, khiếu nại': c / o / m / p / l / a / i / n / t",complaint,,,,"complaint (n) /kəmˈpleɪnt/: lời phàn nàn, khiếu nại."
+12,4,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'dần dần, từ từ': g / r / a / d / u / a / l / l / y",gradually,,,,"gradually (adv) /ˈɡrædʒuəli/: dần dần, từ từ."
+12,4,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'đáng tin cậy': r / e / l / i / a / b / l / e,reliable,,,,reliable (adj) /rɪˈlaɪəbl/: đáng tin cậy.
+12,4,V,listen,urbanisation,urbanisation,,,,urbanisation /ˌɜːbənaɪˈzeɪʃn/ (n): quá trình đô thị hóa.
+12,4,V,listen,proportion,proportion,,,,"proportion /prəˈpɔːʃn/ (n): tỷ lệ, phần so với tổng thể."
+12,4,V,listen,statistic,statistic,,,,statistic /stəˈtɪstɪk/ (n): số liệu thống kê.
+12,4,V,listen,housing,housing,,,,"housing /ˈhaʊzɪŋ/ (n): nhà ở, việc cung cấp nhà ở."
+12,4,V,listen,rapidly,rapidly,,,,rapidly /ˈræpɪdli/ (adv): một cách nhanh chóng.

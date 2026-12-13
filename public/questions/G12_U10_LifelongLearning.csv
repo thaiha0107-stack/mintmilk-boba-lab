@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+12,10,V,mcq,Continuous __ enables adults to keep building knowledge and adaptability at every stage of life.,lifelong learning,child labour,urban sprawl,mass media,lifelong learning (n.phr): học tập suốt đời.
+12,10,V,mcq,Community __ programmes help older citizens update digital skills and stay active in society.,adult education,night shift,peer pressure,carbon footprint,"adult education (n.phr): giáo dục người lớn, giáo dục cho người trưởng thành."
+12,10,V,mcq,Guarding against __ is vital if learners want to keep improving after passing an important exam.,complacency,adaptability,inspiration,institution,"complacency (n): sự tự mãn, ngủ quên trên chiến thắng."
+12,10,V,mcq,Many busy employees rely on __ so they can complete online courses from home after work.,distance learning,heavy lifting,wildlife trade,printed media,"distance learning (n.phr): học từ xa, học trực tuyến."
+12,10,V,mcq,Forward-looking workers actively __ new digital tools instead of resisting unfamiliar methods.,embrace,impose,neglect,restrict,"embrace (v): chủ động đón nhận, nắm lấy (cơ hội, công nghệ mới)."
+12,10,V,mcq,Schools should not __ excessive academic stress on students exploring future career paths.,impose,boost,sharpen,acquire,"impose (v): áp đặt, bắt buộc."
+12,10,V,mcq,"A higher-education __ provides structured degree programmes, libraries, and research guidance.",institution,complacency,reflection,attraction,"institution (n): cơ sở giáo dục, học viện, tổ chức."
+12,10,V,mcq,Sustained learning fosters both career mobility and __ as individuals mature over time.,personal growth,screen time,fast fashion,fossil fuel,personal growth (n.phr): sự phát triển bản thân.
+12,10,V,mcq,Regular __ helps learners review what worked well in their study routine and adjust future goals.,self-reflection,complacency,urbanisation,deforestation,"self-reflection (n.phr): sự tự suy ngẫm, tự đánh giá bản thân."
+12,10,V,mcq,Taking a __ course prepares young learners for practical trades such as culinary arts or mechanics.,vocational,multifaceted,complacent,irrelevant,"vocational (adj): thuộc nghề nghiệp, hướng nghiệp."
+12,10,V,mcq,"__ learners set their own goals, while __ online courses let students study at their own speed.",Self-directed / self-paced,Self-paced / self-directed,Well-rounded / high-achieving,Evening / vocational,self-directed (tự định hướng mục tiêu) vs. self-paced (tự điều chỉnh tốc độ học).
+12,10,V,mcq,"He attends an __ for conversational English, while she finished her diploma at a __.",evening class / night school,night school / evening class,institution / reflection,pursuit / choice,evening class (lớp kỹ năng/ngoại ngữ buổi tối) vs. night school (trường ban đêm lấy bằng cấp).
+12,10,V,mcq,Students __ practical skills through projects and work hard to __ high exam scores.,acquire / achieve,achieve / acquire,embrace / impose,broaden / maintain,acquire (tiếp thu kỹ năng/kiến thức) vs. achieve (đạt được mục tiêu/thành tích).
+12,10,V,mcq,Participating in clubs and volunteer projects helps students become __ individuals.,well-rounded,self-paced,complacent,vocational,"well-rounded (adj): phát triển toàn diện, hài hòa cả tri thức và kỹ năng mềm."
+12,10,V,mcq,Reading books across diverse disciplines and travelling help young people __.,broaden their horizons,follow the crowd,fall behind schedule,rest on their laurels,"Idiom: broaden one's horizons (mở rộng tầm hiểu biết, mở mang kiến thức)."
+12,10,W,mcq,Strong __ is essential for workers who want to thrive in a fast-changing digital economy.,adaptability,adapt,adaptable,adaptably,Sau tính từ 'Strong' cần danh từ làm chủ ngữ: adaptability (khả năng thích nghi).
+12,10,W,mcq,She left her routine administrative job in __ of a master's degree in data science.,pursuit,pursue,pursuer,pursuing,Cụm giới từ cố định: in pursuit of sth (trên con đường theo đuổi điều gì).
+12,10,W,mcq,__ mentors encourage students to question assumptions and keep exploring new subjects.,Inspiring,Inspire,Inspiration,Inspiringly,Trước danh từ 'mentors' cần tính từ chỉ tính chất: Inspiring (truyền cảm hứng).
+12,10,G,mcq,"Technology evolves rapidly, so professionals must __ new competencies and digital tools.",keep up with,look down on,put up with,cut down on,"Phrasal verb: keep up with (theo kịp, cập nhật những phát triển/kỹ năng mới)."
+12,10,G,mcq,"Before her exchange semester abroad, Mai spent two weeks __ her French speaking skills.",brushing up on,falling behind with,looking down on,running out of,"Phrasal verb: brush up on (ôn lại, trau dồi lại một kỹ năng hoặc ngoại ngữ đã học)."
+12,10,G,mcq,"'You should keep learning after leaving school,' my grandfather said. → My grandfather __ me to keep learning.",advised,offered,refused,ordered,Câu tường thuật lời khuyên ('You should...'): advise sb to do sth.
+12,10,G,mcq,"'I'll help you register for the online webinar,' my sister said. → My sister __ to help me register.",offered,ordered,warned,forbade,Câu tường thuật lời đề nghị tự nguyện giúp đỡ ('I'll help you...'): offer to do sth.
+12,10,V,fill,Taking a practical workshop can __ your confidence when applying for a promotion.,boost,,,,Collocation: boost confidence / career prospects (tăng cường sự tự tin / triển vọng nghề nghiệp).
+12,10,V,fill,Deliberate daily practice helps __ your analytical thinking and communication skills.,sharpen,,,,"Collocation: sharpen skills (trau dồi, mài giũa kỹ năng)."
+12,10,V,fill,Joining peer study groups helps learners __ their knowledge by sharing diverse viewpoints.,widen,,,,Collocation: widen one's knowledge / opportunities (mở rộng kiến thức / cơ hội).
+12,10,W,fill,Strong intrinsic __ helps students stay committed when an online course becomes challenging.,motivation,,,,Sau tính từ 'intrinsic' cần danh từ: motivation (động lực học tập).
+12,10,W,fill,Choosing an appropriate study route requires careful __ of your interests and goals.,choice,,,,Sau tính từ 'careful' cần danh từ: choice (sự lựa chọn).
+12,10,G,fill,Select training courses that are directly relevant __ your intended career path.,to,,,,"Cụm giới từ: relevant to sth (phù hợp, thiết thực với điều gì)."
+12,10,G,fill,Learners can progress at their own pace __ modern digital learning platforms.,on,,,,Cụm giới từ: on digital/online platforms (trên các nền tảng học tập trực tuyến).
+12,10,G,fill,Lan decided to sign __ for an online course in data literacy to strengthen her CV.,up,,,,Phrasal verb: sign up for sth (đăng ký tham gia khóa học/chương trình).
+12,10,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'nâng cao kỹ năng': l / i / s / l / p / u / k,upskill,,,,"upskill (v) /ˌʌpˈskɪl/: nâng cao kỹ năng, đào tạo thêm kỹ năng mới."
+12,10,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'đa chiều, nhiều khía cạnh': t / m / f / c / e / u / i / t / l / a / d / e",multifaceted,,,,"multifaceted (adj) /ˌmʌltiˈfæsɪtɪd/: đa chiều, nhiều khía cạnh."
+12,10,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'dễ thích nghi, linh hoạt': a / d / b / a / p / l / t / a / e",adaptable,,,,"adaptable (adj) /əˈdæptəbl/: dễ thích nghi, linh hoạt."
+12,10,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'duy trì, giữ vững': n / a / n / i / i / m / t / a",maintain,,,,"maintain (v) /meɪnˈteɪn/: duy trì, giữ vững."
+12,10,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'phù hợp, thiết thực': t / v / e / n / e / l / r / a",relevant,,,,"relevant (adj) /ˈreləvənt/: phù hợp, thiết thực, có liên quan."
+12,10,V,listen,complacency,complacency,,,,"complacency /kəmˈpleɪsnsi/ (n): sự tự mãn, sự hài lòng với bản thân."
+12,10,V,listen,embrace,embrace,,,,"embrace /ɪmˈbreɪs/ (v): đón nhận, nắm lấy cơ hội hoặc ý tưởng mới."
+12,10,V,listen,acquire,acquire,,,,"acquire /əˈkwaɪə(r)/ (v): tiếp thu, học hỏi, có được kỹ năng hoặc kiến thức."
+12,10,V,listen,institution,institution,,,,"institution /ˌɪnstɪˈtjuːʃn/ (n): cơ sở giáo dục, học viện, tổ chức."
+12,10,V,listen,vocational,vocational,,,,"vocational /vəʊˈkeɪʃənl/ (adj): thuộc nghề nghiệp, hướng nghiệp."

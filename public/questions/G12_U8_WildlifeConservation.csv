@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+12,8,V,mcq,"Strict laws are needed to __ local wildlife, while coral nurseries help __ damaged reefs in their natural state.",conserve / preserve,poach / degrade,release / house,monitor / survive,conserve (bảo tồn quản lý tài nguyên) vs. preserve (giữ gìn nguyên trạng).
+12,8,V,mcq,"Sea turtles are __ due to poaching and plastic waste, whereas dinosaurs became __ millions of years ago.",endangered / extinct,extinct / endangered,rare / captive,vulnerable / marine,endangered (đang có nguy cơ tuyệt chủng) vs. extinct (đã tuyệt chủng hoàn toàn).
+12,8,V,mcq,Forest rangers patrol the national park day and night to stop criminals who __ rare tigers for profit.,poach,house,survive,monitor,"poach (v): săn bắt, đánh bắt bất hợp pháp động vật quý hiếm."
+12,8,V,mcq,Animals bred in __ are often kept in large __ areas at the wildlife rescue centre before recovery.,captivity / enclosure,debris / nursery,mammal / primate,clearance / habitat,"captivity (tình trạng bị nuôi nhốt) vs. enclosure (khu vực rào kín, chuồng thú bán hoang dã)."
+12,8,V,mcq,Volunteers __ an injured gibbon from an illegal snare and later __ it back into the protected forest.,rescued / released,released / rescued,monitored / poached,degraded / conserved,rescue (giải cứu khỏi bẫy) vs. release (thả về môi trường tự nhiên).
+12,8,V,mcq,"Unlike monkeys, __ such as gibbons and gorillas do not have tails and have larger brains.",apes,corals,nurseries,debris,"ape (n): loài vượn lớn không đuôi (gibbon, orangutan, gorilla)."
+12,8,V,mcq,Illegal logging and farming have __ natural tiger habitats across many parts of Asia.,degraded,conserved,released,housed,"degrade (v): làm suy thoái, xuống cấp môi trường sống."
+12,8,V,mcq,"On the IUCN Red List, __ signals high risk in the wild, whereas __ is the most severe level before extinction.",vulnerable / critically endangered,endangered / extinct,rare / marine,captive / threatened,vulnerable (sắp nguy cấp) vs. critically endangered (cực kỳ nguy cấp).
+12,8,V,mcq,Floating plastic bags and broken fishing nets are major forms of marine __ that harm sea turtles.,debris,enclosure,primate,mammal,"debris (n, không đếm được): mảnh vỡ, mảnh vụn, rác thải trôi nổi."
+12,8,V,mcq,The rescue centre was set up to __ injured and orphaned primates until they can return to nature.,house,poach,degrade,threaten,"house (v): cung cấp nơi ở, nuôi giữ động vật tại trung tâm cứu hộ."
+12,8,V,mcq,Coastal wetlands and beaches serve as vital __ grounds where sea turtles lay their eggs.,spawning,captive,extinct,rare,"spawning ground (n.phr): nơi đẻ trứng của rùa biển, cá, ếch."
+12,8,V,mcq,Marine biologists set up underwater __ nurseries to grow young corals and restore damaged reefs.,coral,ape,captive,extinct,coral nursery: vườn ươm san hô non.
+12,8,W,mcq,"Wildlife __ requires joint efforts from governments, conservationists, and local communities.",conservation,conserve,conservative,conservatively,Wildlife conservation: sự bảo tồn động vật hoang dã.
+12,8,W,mcq,Habitat loss and illegal hunting are among the greatest __ facing wild tigers today.,threats,threaten,threatened,threateningly,Sau 'the greatest' cần danh từ số nhiều: threats (những mối đe dọa).
+12,8,W,mcq,The long-term __ of endangered animals depends on protecting forests and oceans.,survival,survive,surviving,survivable,"Sau 'The long-term' và trước 'of' cần danh từ: survival (sự sống còn, sinh tồn)."
+12,8,W,mcq,Conservationists warn that rapid habitat __ puts many forest mammals at risk.,degradation,degrade,degraded,degrading,habitat degradation: sự suy thoái môi trường sống.
+12,8,G,mcq,Injured wild animals cannot survive in the wild __ they receive proper medical care and recover.,unless,as if,so that,by contrast,Mệnh đề điều kiện: unless = trừ khi (if ... not).
+12,8,G,mcq,Sea turtles can return to lay eggs on the beach __ the nesting ground remains clean and undisturbed.,provided that,unless,as if,so that,Mệnh đề điều kiện: provided that / as long as = miễn là.
+12,8,G,mcq,Gibbons are __ famous for their loud morning songs __ they are for swinging through the trees.,as ... as,such ... that,unless ... if,so ... if,Cấu trúc so sánh bằng: as + adj + as.
+12,8,G,mcq,Habitat loss is __ a serious threat to wild tigers __ urgent action is needed to save them.,such ... that,so ... as,as ... as,unless ... that,Mệnh đề chỉ kết quả với cụm danh từ số ít: such + a/an + adj + N + that.
+12,8,G,mcq,Illegal logging can __ large areas of forest and destroy wildlife habitats.,wipe out,tune in,look up,log in,"Phrasal verb: wipe out (xóa sổ, làm tuyệt chủng)."
+12,8,G,mcq,Many species could __ if we fail to protect their natural habitats.,die out,put up,place on,account for,Phrasal verb: die out (chết dần và tuyệt chủng).
+12,8,V,fill,Conservationists work hard to reduce the __ for illegal wild animal body parts.,demand,,,,reduce the demand for: giảm nhu cầu tiêu thụ đối với.
+12,8,V,fill,Governments should __ strict laws to punish illegal poaching and wildlife trafficking.,impose,,,,impose strict laws: ban hành luật nghiêm ngặt.
+12,8,V,fill,Scientists use cameras and GPS collars to __ endangered wildlife movements in reserves.,monitor,,,,"monitor (v): theo dõi, giám sát số lượng và tình trạng loài."
+12,8,V,fill,A __ is a warm-blooded animal that usually has fur and feeds its young with milk.,mammal,,,,mammal (n): động vật có vú.
+12,8,G,fill,Many rare species are at risk __ extinction because of illegal poaching and habitat loss.,of,,,,Cụm giới từ: at risk of extinction (có nguy cơ tuyệt chủng).
+12,8,G,fill,The wildlife sanctuary is home __ more than 170 primates belonging to 14 different species.,to,,,,Cụm từ cố định: be home to (là nơi sinh sống của).
+12,8,G,fill,"After recovering from injury, healthy sea turtles are released __ the ocean.",into,,,,Cấu trúc: release animals into the wild/ocean (thả động vật về tự nhiên).
+12,8,W,fill,Poaching has caused a sharp __ in wild tiger populations over the past century.,decline,,,,decline (n): sự suy giảm (a sharp decline).
+12,8,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'tình trạng bị nuôi nhốt': c / a / p / t / i / v / i / t / y,captivity,,,,"captivity (n) /kæpˈtɪvəti/: tình trạng bị nuôi nhốt, giam cầm."
+12,8,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'khu vực rào kín, chuồng thú': e / n / c / l / o / s / u / r / e",enclosure,,,,"enclosure (n) /ɪnˈkləʊʒə(r)/: khu vực rào kín, chuồng thú bán hoang dã."
+12,8,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'bộ/loài linh trưởng': p / r / i / m / a / t / e,primate,,,,primate (n) /ˈpraɪmeɪt/: bộ/loài linh trưởng.
+12,8,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'giải cứu': r / e / s / c / u / e,rescue,,,,"rescue (v, n) /ˈreskjuː/: giải cứu, cuộc giải cứu."
+12,8,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'loài vượn hót vang': g / i / b / b / o / n,gibbon,,,,gibbon (n) /ˈɡɪbən/: loài vượn nhỏ nổi tiếng với tiếng hót vang.
+12,8,V,listen,extinct,extinct,,,,extinct /ɪkˈstɪŋkt/ (adj): tuyệt chủng.
+12,8,V,listen,vulnerable,vulnerable,,,,"vulnerable /ˈvʌlnərəbl/ (adj): dễ bị tổn thương, sắp nguy cấp."
+12,8,V,listen,marine,marine,,,,"marine /məˈriːn/ (adj): thuộc về biển, dưới biển."
+12,8,V,listen,survive,survive,,,,"survive /səˈvaɪv/ (v): sống sót, tồn tại."
+12,8,V,listen,threatened,threatened,,,,threatened /ˈθretnd/ (adj): bị đe dọa.

@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+11,3,V,mcq,"Roads, water pipes, and electricity networks form part of a city's __.",infrastructure,population,architecture,landscape,"infrastructure (n): cơ sở hạ tầng (đường sá, hệ thống điện nước, giao thông)."
+11,3,V,mcq,The urban plan gives __ more say in decisions that affect the cities where they live.,city dwellers,holidaymakers,rural residents,overseas visitors,"city dwellers (np): cư dân đô thị, người sống ở thành phố."
+11,3,V,mcq,A building that rises far above the surrounding towers is often described as a __.,skyscraper,warehouse,townhouse,bungalow,skyscraper (n): tòa nhà chọc trời.
+11,3,V,mcq,"The square is now a __: people may walk there, but ordinary motor vehicles are not allowed.",pedestrian zone,residential district,shopping centre,parking zone,pedestrian zone (np): khu vực dành cho người đi bộ.
+11,3,V,mcq,Engineers placed a smart __ near the road to detect changes in traffic flow.,sensor,signpost,barrier,reflector,"sensor (n): cảm biến (thiết bị phát hiện, phản ứng với thay đổi)."
+11,3,V,mcq,The city aims to protect __ by creating green habitats for many different plants and animals.,biodiversity,public access,urban density,population growth,biodiversity (n): đa dạng sinh học.
+11,3,V,mcq,Trees and seating areas have been added to the __ on top of the apartment building.,roof garden,basement,ground-floor lobby,courtyard,roof garden (np): vườn trên mái nhà.
+11,3,V,mcq,Residents welcomed the new park because shared activities there created a stronger __.,sense of community,sense of direction,sense of humour,sense of urgency,sense of community (np): cảm giác gắn kết và thuộc về cộng đồng.
+11,3,V,mcq,Using stolen passwords to access residents' online accounts is an example of __.,cybercrime,social interaction,urban development,traffic congestion,cybercrime (n): tội phạm mạng.
+11,3,V,mcq,"When the parking app charged her twice, Lan contacted customer support to request a __.",refund,deposit,subscription,surcharge,receive/request a refund: nhận/yêu cầu hoàn tiền.
+11,3,V,mcq,"Both buses carry the same number of passengers, but the new one uses less fuel, making it more __.",efficient,convenient,effective,accessible,"efficient (adj): có hiệu suất cao, ít lãng phí nhiên liệu/năng lượng; effective là đạt mục tiêu đề ra."
+11,3,V,mcq,"The street is full of music, conversation, and evening activities; visitors describe it as __.",lively,liveable,livelihood,living,"lively (adj): sôi động, nhộn nhịp; liveable (adj): đáng sống, điều kiện phù hợp để sinh sống."
+11,3,V,mcq,"Before choosing a design, the council compared its __, considering both its benefits and drawbacks.",pros and cons,costs and fees,rules and regulations,aims and objectives,pros and cons: các mặt lợi và hại (benefits and drawbacks).
+11,3,W,mcq,"The new traffic system operates more __, using less electricity to manage junctions.",efficiently,efficient,inefficient,efficiency,Bổ nghĩa cho động từ 'operates' cần trạng từ: efficiently (một cách hiệu quả).
+11,3,W,mcq,The __ of smart sensors along the main road took two weeks to complete.,installation,installed,install,installs,Sau mạo từ 'The' và trước 'of' cần danh từ: installation (sự lắp đặt).
+11,3,W,mcq,The public display is __: users can touch the screen to choose a route and get directions.,interactive,interaction,interactively,interact,Sau động từ 'is' cần tính từ: interactive (có tính tương tác).
+11,3,W,mcq,"The bus stop is __ located beside the main entrance, so passengers need not walk far.",conveniently,convenient,inconvenient,convenience,Trước phân từ 'located' cần trạng từ: conveniently (một cách thuận tiện).
+11,3,W,mcq,Better street lighting and reliable buses made the neighbourhood much more __ for families.,liveable,liveability,living,live,"liveable (adj): đáng sống, dễ chịu để sinh sống."
+11,3,W,mcq,City services are becoming __ advanced as sensors and automated systems are introduced.,technologically,technologist,technology,technological,Trước tính từ 'advanced' cần trạng từ: technologically (về mặt công nghệ).
+11,3,W,mcq,The payment app stores transaction records __ so that unauthorised users cannot read them.,securely,security,insecure,secure,"Bổ nghĩa cho động từ 'stores' cần trạng từ: securely (một cách an toàn, bảo mật)."
+11,3,G,mcq,"Smart street lights save electricity automatically, so please do not forget to __ when leaving.",turn them off,turn off them,turn them of,turn away them,"Với đại từ tân ngữ ('them'), phải đặt giữa động từ và tiểu từ: turn them off."
+11,3,G,mcq,The city's bike-sharing network is __ over fifty stations across all urban districts.,made up of,worked out,found out,got around,"be made up of: được cấu thành từ, bao gồm."
+11,3,G,fill,Reducing the number of private cars can have a positive impact __ air quality.,on,,,,Cấu trúc: have an impact on something (có tác động đến điều gì).
+11,3,G,fill,The planners proposed a practical solution __ the shortage of affordable housing.,to,,,,Cấu trúc: a solution to a problem (giải pháp cho một vấn đề).
+11,3,G,fill,Bus services must expand to cope __ the city's rapidly growing population.,with,,,,"Cấu trúc: cope with something (ứng phó, giải quyết khó khăn/nhu cầu)."
+11,3,G,fill,Some residents are concerned __ how their personal information will be used by smart cameras.,about,,,,Cấu trúc: be concerned about something (lo ngại về điều gì).
+11,3,G,fill,"After using a shared bicycle, riders must return it __ an approved docking station.",to,,,,Cấu trúc: return something to a place (trả lại thứ gì về một nơi).
+11,3,V,fill,"Before the cameras were installed, residents asked how the council would protect their __.",privacy,,,,"privacy (n): sự riêng tư, quyền kiểm soát thông tin cá nhân."
+11,3,V,fill,"Because sunlight and wind are naturally replenished, they are called __ energy sources.",renewable,,,,renewable energy: năng lượng có thể tái tạo.
+11,3,V,fill,The mobile app automatically works __ the exact fare of each metro trip.,out,,,,"Phrasal verb: work out (tính toán, tìm ra)."
+11,3,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'tòa nhà chọc trời': s / k / y / s / c / r / a / p / e / r,skyscraper,,,,skyscraper (n) /ˈskaɪskreɪpə/: tòa nhà chọc trời.
+11,3,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'đa dạng sinh học': b / i / o / d / i / v / e / r / s / i / t / y,biodiversity,,,,biodiversity (n) /ˌbaɪəʊdaɪˈvɜːsəti/: đa dạng sinh học.
+11,3,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'tội phạm mạng': c / y / b / e / r / c / r / i / m / e,cybercrime,,,,cybercrime (n) /ˈsaɪbəkraɪm/: tội phạm mạng.
+11,3,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'sự riêng tư': p / r / i / v / a / c / y,privacy,,,,privacy (n) /ˈprɪvəsi/: sự riêng tư.
+11,3,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'vận hành, hoạt động': o / p / e / r / a / t / e",operate,,,,"operate (v) /ˈɒpəreɪt/: hoạt động, vận hành."
+11,3,V,listen,infrastructure,infrastructure,,,,infrastructure /ˈɪnfrəstrʌktʃə/ (n): cơ sở hạ tầng.
+11,3,V,listen,sustainable,sustainable,,,,sustainable /səˈsteɪnəbl/ (adj): bền vững.
+11,3,V,listen,efficiently,efficiently,,,,"efficiently /ɪˈfɪʃəntli/ (adv): một cách hiệu quả, ít lãng phí."
+11,3,V,listen,interactive,interactive,,,,interactive /ˌɪntərˈæktɪv/ (adj): có tính tương tác.
+11,3,V,listen,pedestrian,pedestrian,,,,"pedestrian /pəˈdestriən/ (n, adj): người đi bộ (pedestrian zone)."

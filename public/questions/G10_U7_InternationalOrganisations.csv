@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+10,7,V,mcq,__ works in over 190 countries to protect children's rights and support their education and health.,UNICEF,WTO,IMF,ASEAN,"UNICEF (Quỹ Nhi đồng Liên Hợp Quốc): bảo vệ quyền trẻ em và hỗ trợ giáo dục, y tế."
+10,7,V,mcq,"__ helps developing countries build sustainable economies, reduce poverty, and adapt to climate change.",UNDP,WTO,UNICEF,WHO,UNDP (Chương trình Phát triển Liên Hợp Quốc): hỗ trợ phát triển bền vững và giảm nghèo.
+10,7,V,mcq,"As a member of the __, Viet Nam follows global trade rules and participates in wider international markets.",WTO,UNICEF,UNDP,UNESCO,WTO (Tổ chức Thương mại Thế giới): điều phối các quy tắc thương mại toàn cầu.
+10,7,V,mcq,The __ provides financial advice and loans to help member countries maintain economic stability.,IMF,UNICEF,WTO,FAO,IMF (Quỹ Tiền tệ Quốc tế): tư vấn tài chính và hỗ trợ ổn định kinh tế.
+10,7,V,mcq,Viet Nam's __ programme has helped millions of households improve their living standards.,poverty reduction,power supply,battery life,screen brightness,poverty reduction (n.phr): công cuộc giảm nghèo.
+10,7,V,mcq,Vietnamese soldiers have contributed to United Nations __ missions to help maintain stability in difficult regions.,peacekeeping,careless,domestic,optional,peacekeeping missions: các sứ mệnh gìn giữ hòa bình.
+10,7,V,mcq,Special aid programmes reach __ children in remote areas who need extra learning support.,disadvantaged,careless,optional,domestic,"disadvantaged children: trẻ em có hoàn cảnh khó khăn, bị thiệt thòi."
+10,7,V,mcq,Clean drinking water and basic healthcare are __ for every community's well-being.,essential,optional,careless,domestic,"essential (adj): thiết yếu, cần thiết."
+10,7,V,mcq,Global partnerships support __ growth while encouraging the __ use of natural resources.,economic / economical,economical / economic,economic / noisy,economical / bulky,economic growth (tăng trưởng kinh tế) vs. economical use (sử dụng tiết kiệm nguồn lực).
+10,7,V,mcq,Viet Nam has __ major development goals and __ valuable experience in global cooperation.,achieved / gained,gained / achieved,lost / achieved,blocked / achieved,achieve goals (đạt mục tiêu) và gain experience (tích lũy kinh nghiệm).
+10,7,V,mcq,Laws __ children's safety while cultural programmes __ traditional heritage.,protect / preserve,preserve / protect,harm / destroy,block / lose,protect (bảo vệ khỏi nguy hiểm) vs. preserve (bảo tồn nguyên vẹn di sản).
+10,7,V,mcq,Viet Nam is a full __ of several global bodies and a regular __ in international forums.,member / participant,shortage / member,participant / shortage,violation / member,member (thành viên tổ chức) và participant (người tham gia diễn đàn/sự kiện).
+10,7,V,mcq,Aid projects help reduce __ and ease local __ of clean water during dry seasons.,poverty / shortage,shortage / poverty,benefit / poverty,achievement / shortage,poverty (tình trạng nghèo đói kéo dài) vs. shortage (sự thiếu hụt tạm thời).
+10,7,V,mcq,Viet Nam maintains cooperative __ with many countries and builds close __ with partners.,relations / relationships,shortages / relations,poverties / relationships,violations / relations,relations (quan hệ ngoại giao/hợp tác giữa các quốc gia) vs. relationships (mối quan hệ gắn bó với đối tác).
+10,7,V,mcq,Joining global organisations has __ the door to wider trade and international cooperation.,opened,closed,locked,blocked,Idiom: open the door to sth (mở ra cánh cửa dẫn tới cơ hội/thành công).
+10,7,W,mcq,The government demonstrated a strong __ to sustainable growth and international cooperation.,commitment,commit,committed,committing,Sau tính từ 'strong' cần danh từ: commitment (sự cam kết).
+10,7,W,mcq,Viet Nam's __ in reducing poverty and expanding trade has been widely recognised.,achievement,achieve,achievable,achiever,Sau sở hữu cách 'Viet Nam's' cần danh từ: achievement (thành tựu).
+10,7,W,mcq,UNICEF provides __ support to help disadvantaged children attend school.,educational,educate,education,educator,Trước danh từ 'support' cần tính từ: educational (thuộc giáo dục).
+10,7,W,mcq,Joining global trade agreements has been __ to Viet Nam's economy.,beneficial,benefit,beneficially,beneficiary,Sau động từ 'has been' cần tính từ: beneficial (có lợi).
+10,7,W,mcq,Economic policies should be managed __ to create long-term stability.,economically,economy,economic,economise,Bổ nghĩa cho động từ 'managed' cần trạng từ: economically (về mặt kinh tế / một cách tiết kiệm).
+10,7,G,mcq,Member nations commit to __ the environment and supporting children's well-being.,protecting,protect,protected,protection,Cấu trúc: commit to + V-ing/N (cam kết làm gì).
+10,7,G,mcq,A speaker delivered the opening remarks __ behalf of the international organisation.,on,at,to,with,"Cụm giới từ cố định: on behalf of (thay mặt cho, đại diện cho)."
+10,7,V,fill,Countries should __ hands to solve global problems such as climate change and disease.,join,,,,"Idiom: join hands (to do sth): chung tay, hợp tác làm gì."
+10,7,V,fill,Viet Nam __ an active role in regional and international cooperation.,plays,,,,Idiom: play an active role in (đóng vai trò tích cực trong).
+10,7,V,fill,International agencies __ out projects that improve healthcare and learning for children.,carry,,,,"Phrasal verb: carry out projects/programs (thực hiện, triển khai dự án)."
+10,7,V,fill,An international __ visited the city to share modern farming techniques with local growers.,expert,,,,expert (n): chuyên gia.
+10,7,G,fill,The project is carried out __ cooperation with local schools and international partners.,in,,,,Cụm giới từ cố định: in cooperation with (hợp tác cùng với).
+10,7,G,fill,Both local businesses and consumers can benefit __ smoother international trade rules.,from,,,,Cấu trúc: benefit from sth (hưởng lợi từ cái gì).
+10,7,G,fill,Many scholarship opportunities are open __ young learners from developing countries.,to,,,,Cấu trúc: be open to sb (rộng mở cho ai).
+10,7,W,fill,Special laws exist for the __ of children's rights worldwide.,protection,,,,Sau mạo từ 'the' và trước 'of' cần danh từ: protection (sự bảo vệ).
+10,7,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'gìn giữ hòa bình': p / e / a / c / e / k / e / e / p / i / n / g,peacekeeping,,,,"peacekeeping (n, adj) /ˈpiːskiːpɪŋ/: gìn giữ hòa bình."
+10,7,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'sự cam kết': c / o / m / m / i / t / m / e / n / t,commitment,,,,commitment (n) /kəˈmɪtmənt/: sự cam kết.
+10,7,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'thiết yếu, cần thiết': e / s / s / e / n / t / i / a / l",essential,,,,"essential (adj) /ɪˈsenʃl/: thiết yếu, cần thiết."
+10,7,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'thuộc khu vực, vùng miền': r / e / g / i / o / n / a / l",regional,,,,"regional (adj) /ˈriːdʒənl/: thuộc khu vực, vùng miền."
+10,7,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'sự nghèo đói': p / o / v / e / r / t / y,poverty,,,,poverty (n) /ˈpɒvəti/: sự nghèo đói.
+10,7,V,listen,organisation,organisation,,,,organisation /ˌɔːɡənaɪˈzeɪʃn/ (n): tổ chức.
+10,7,V,listen,opportunity,opportunity,,,,opportunity /ˌɒpəˈtjuːnəti/ (n): cơ hội.
+10,7,V,listen,achieve,achieve,,,,achieve /əˈtʃiːv/ (v): đạt được.
+10,7,V,listen,support,support,,,,"support /səˈpɔːt/ (v, n): hỗ trợ, ủng hộ."
+10,7,V,listen,relation,relation,,,,relation /rɪˈleɪʃn/ (n): mối quan hệ.

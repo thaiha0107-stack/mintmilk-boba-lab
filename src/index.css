@@ -1,0 +1,702 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Nunito', sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Quicksand', sans-serif;
+  }
+}
+
+/* Mint subway tile wall with 2.5D glossy grout lines */
+.bg-mint-tiles {
+  background-color: #cdeee1;
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.45) 0%, rgba(167, 232, 207, 0.25) 100%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.72) 2px, transparent 2px),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.72) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(130, 205, 178, 0.25) 1px, transparent 1px);
+  background-size: 100% 100%, 44px 22px, 44px 22px, 22px 22px;
+  background-position: 0 0, 0 0, 0 0, 22px 11px;
+}
+
+/* Oak wood floor with 2.5D perspective planks & grain */
+.bg-oak-floor {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(139, 90, 43, 0.14) 0px,
+      rgba(139, 90, 43, 0.14) 2px,
+      transparent 2px,
+      transparent 68px
+    ),
+    repeating-linear-gradient(
+      180deg,
+      rgba(255, 240, 218, 0.22) 0px,
+      rgba(255, 240, 218, 0.22) 2px,
+      rgba(181, 131, 79, 0.12) 2px,
+      rgba(181, 131, 79, 0.12) 20px
+    ),
+    linear-gradient(180deg, #deb688 0%, #d2a16e 55%, #c58f59 100%);
+}
+
+/* Poke Cat Animations */
+@keyframes poke-blink {
+  0%, 44%, 48%, 92%, 96%, 100% {
+    transform: scaleY(1);
+  }
+  46%, 94% {
+    transform: scaleY(0.08);
+  }
+}
+
+@keyframes poke-tail-wag {
+  0%, 100% {
+    transform: rotate(-10deg);
+  }
+  50% {
+    transform: rotate(16deg);
+  }
+}
+
+@keyframes poke-breathe {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-2.5px) scale(1.015);
+  }
+}
+
+@keyframes poke-happy-hop {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg) scale(1);
+  }
+  30% {
+    transform: translateY(-7px) rotate(-2deg) scale(1.04);
+  }
+  60% {
+    transform: translateY(-2px) rotate(2deg) scale(1.02);
+  }
+}
+
+@keyframes poke-wobble {
+  0%, 100% {
+    transform: translateX(0px) rotate(0deg);
+  }
+  25% {
+    transform: translateX(-3px) rotate(-3deg);
+  }
+  75% {
+    transform: translateX(3px) rotate(3deg);
+  }
+}
+
+.animate-poke-blink {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: poke-blink 4.8s ease-in-out infinite;
+}
+
+.animate-poke-tail {
+  transform-box: fill-box;
+  transform-origin: 18px 80%;
+  animation: poke-tail-wag 2.4s ease-in-out infinite;
+}
+
+.animate-poke-breathe {
+  animation: poke-breathe 2.8s ease-in-out infinite;
+}
+
+.animate-poke-happy {
+  animation: poke-happy-hop 0.9s ease-in-out infinite;
+}
+
+.animate-poke-wobble {
+  animation: poke-wobble 0.65s ease-in-out 2;
+}
+
+/* Customer Entrance & Sitting Bounce */
+@keyframes customer-enter {
+  0% {
+    opacity: 0;
+    transform: translateX(-38px) scale(0.92);
+  }
+  60% {
+    opacity: 1;
+    transform: translateX(4px) scale(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes customer-sit-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(-16px) scale(0.75);
+  }
+  65% {
+    opacity: 1;
+    transform: translateY(2px) scale(1.06);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes float-coin {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.85);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1.05);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-28px) scale(1);
+  }
+}
+
+@keyframes pour-flow {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 0 32px;
+  }
+}
+
+@keyframes syrup-flow {
+  0% {
+    background-position: 0 0;
+    opacity: 0.9;
+  }
+  100% {
+    background-position: 0 24px;
+    opacity: 1;
+  }
+}
+
+@keyframes syrup-bottle-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.85);
+  }
+  15% {
+    opacity: 1;
+    transform: translateY(0px) scale(1.03);
+  }
+  88% {
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.9);
+  }
+}
+
+@keyframes syrup-pump-press {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  45% {
+    transform: translateY(7px);
+  }
+}
+
+@keyframes sparkle-swirl {
+  0% {
+    opacity: 0;
+    transform: rotate(0deg) scale(0.55);
+  }
+  25% {
+    opacity: 1;
+    transform: rotate(120deg) scale(1.05);
+  }
+  75% {
+    opacity: 0.95;
+    transform: rotate(280deg) scale(1.12);
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(380deg) scale(0.65);
+  }
+}
+
+@keyframes sparkle-twinkle {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(0.6) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2) rotate(45deg);
+  }
+}
+
+@keyframes bubble-rise {
+  0% {
+    transform: translateY(0) scale(0.7);
+    opacity: 0.75;
+  }
+  100% {
+    transform: translateY(-38px) scale(1.15);
+    opacity: 0;
+  }
+}
+
+@keyframes liquid-wave {
+  0% {
+    transform: translateX(0px);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes liquid-wave-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0px);
+  }
+}
+
+@keyframes splash-crown {
+  0%, 100% {
+    transform: scaleX(0.85) scaleY(0.85);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scaleX(1.25) scaleY(1.15);
+    opacity: 1;
+  }
+}
+
+@keyframes splash-drop {
+  0% {
+    transform: translateY(0) scale(0.85);
+    opacity: 0.95;
+  }
+  50% {
+    transform: translateY(-13px) scale(1.1);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(2px) scale(0.45);
+    opacity: 0;
+  }
+}
+
+@keyframes splash-bubble-left {
+  0% {
+    transform: translate(0, 0) scale(0.7);
+    opacity: 0.95;
+  }
+  60% {
+    transform: translate(-11px, -14px) scale(1.05);
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate(-15px, -3px) scale(0.4);
+    opacity: 0;
+  }
+}
+
+@keyframes splash-bubble-right {
+  0% {
+    transform: translate(0, 0) scale(0.7);
+    opacity: 0.95;
+  }
+  60% {
+    transform: translate(11px, -14px) scale(1.05);
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate(15px, -3px) scale(0.4);
+    opacity: 0;
+  }
+}
+
+.animate-liquid-wave {
+  animation: liquid-wave 0.95s linear infinite;
+}
+
+.animate-liquid-wave-reverse {
+  animation: liquid-wave-reverse 1.35s linear infinite;
+}
+
+.animate-splash-crown {
+  animation: splash-crown 0.42s ease-in-out infinite;
+}
+
+.animate-splash-drop {
+  animation: splash-drop 0.5s ease-out infinite;
+}
+
+.animate-splash-left {
+  animation: splash-bubble-left 0.58s ease-out infinite;
+}
+
+.animate-splash-right {
+  animation: splash-bubble-right 0.58s ease-out infinite;
+}
+
+.animate-syrup-flow {
+  animation: syrup-flow 0.28s linear infinite;
+}
+
+.animate-syrup-bottle {
+  animation: syrup-bottle-pop 0.82s ease-in-out forwards;
+}
+
+.animate-sparkle-swirl {
+  animation: sparkle-swirl 0.82s ease-out forwards;
+}
+
+.animate-sparkle-twinkle {
+  animation: sparkle-twinkle 0.45s ease-in-out infinite;
+}
+
+.animate-customer-enter {
+  animation: customer-enter 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-customer-sit {
+  animation: customer-sit-pop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.animate-float-coin {
+  animation: float-coin 1.8s ease-out forwards;
+}
+
+.animate-pour-flow {
+  animation: pour-flow 0.35s linear infinite;
+}
+
+.animate-bubble-rise {
+  animation: bubble-rise 1.2s ease-out infinite;
+}
+
+@keyframes topping-drop-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-118px) scale(0.78) rotate(var(--start-rot, -16deg));
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(3px) scale(1.04) rotate(var(--end-rot, 0deg));
+  }
+  86% {
+    transform: translateY(-3px) scale(0.98) rotate(var(--end-rot, 0deg));
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px) scale(1) rotate(var(--end-rot, 0deg));
+  }
+}
+
+@keyframes foam-settle {
+  0% {
+    opacity: 0;
+    transform: translateY(-36px) scaleX(0.65) scaleY(0.7);
+  }
+  65% {
+    opacity: 1;
+    transform: translateY(2px) scaleX(1.03) scaleY(1.04);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px) scaleX(1) scaleY(1);
+  }
+}
+
+.animate-topping-drop {
+  animation: topping-drop-in 0.56s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-foam-settle {
+  animation: foam-settle 0.52s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes machine-vibrate {
+  0%, 100% {
+    transform: translate(0px, 0px) rotate(0deg);
+  }
+  25% {
+    transform: translate(-1.5px, 1px) rotate(-0.8deg);
+  }
+  50% {
+    transform: translate(1.5px, -1px) rotate(0.8deg);
+  }
+  75% {
+    transform: translate(-1px, -0.5px) rotate(-0.5deg);
+  }
+}
+
+.animate-machine-vibrate {
+  animation: machine-vibrate 0.22s linear infinite;
+}
+
+@keyframes cup-fly-land {
+  0% {
+    opacity: 0.72;
+    transform: translate(-125px, -44px) scale(0.68) rotate(-8deg);
+  }
+  72% {
+    opacity: 1;
+    transform: translate(4px, 2px) scale(1.03) rotate(1deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0px, 0px) scale(1) rotate(0deg);
+  }
+}
+
+@keyframes ice-cube-drop {
+  0% {
+    opacity: 0;
+    transform: translateY(-72px) scale(0.7) rotate(-25deg);
+  }
+  75% {
+    opacity: 1;
+    transform: translateY(3px) scale(1.05) rotate(6deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px) scale(1) rotate(var(--ice-rot, 10deg));
+  }
+}
+
+.animate-cup-fly-land {
+  animation: cup-fly-land 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-ice-drop {
+  animation: ice-cube-drop 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes svg-dash-pour {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -36;
+  }
+}
+
+@keyframes stream-retract-up {
+  0% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleY(0);
+    opacity: 0;
+  }
+}
+
+.animate-svg-dash-pour {
+  animation: svg-dash-pour 0.36s linear infinite;
+}
+
+.animate-stream-retract {
+  transform-origin: top center;
+  animation: stream-retract-up 0.18s ease-in forwards;
+}
+
+@keyframes cup-slide-to-sealer {
+  0% {
+    opacity: 0.78;
+    transform: translateX(-96px) translateY(-10px) scale(1.06);
+  }
+  75% {
+    opacity: 1;
+    transform: translateX(2px) translateY(0px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0px) translateY(0px) scale(1);
+  }
+}
+
+.animate-cup-to-sealer {
+  animation: cup-slide-to-sealer 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes straw-pop-in {
+  0% {
+    opacity: 0;
+    transform: translate(-36px, -18px) rotate(-24deg) scale(0.75);
+  }
+  70% {
+    opacity: 1;
+    transform: translate(2px, 2px) rotate(10deg) scale(1.05);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0px, 0px) rotate(8deg) scale(1);
+  }
+}
+
+.animate-straw-pop {
+  animation: straw-pop-in 0.38s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes bag-pack-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.82);
+  }
+  65% {
+    opacity: 1;
+    transform: translateY(-3px) scale(1.04);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+  }
+}
+
+.animate-bag-pack {
+  animation: bag-pack-pop 0.42s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes bobago-window-arrive {
+  0% {
+    transform: scale(0.94) translateY(0px);
+    filter: drop-shadow(0 0 0 rgba(87, 207, 163, 0));
+  }
+  25% {
+    transform: scale(1.09) translateY(-5px);
+    filter: drop-shadow(0 0 12px rgba(87, 207, 163, 0.85));
+  }
+  50% {
+    transform: scale(0.98) translateY(0px);
+    filter: drop-shadow(0 0 8px rgba(244, 114, 182, 0.65));
+  }
+  75% {
+    transform: scale(1.05) translateY(-3px);
+    filter: drop-shadow(0 0 10px rgba(87, 207, 163, 0.75));
+  }
+  100% {
+    transform: scale(1) translateY(0px);
+    filter: drop-shadow(0 4px 8px rgba(30, 60, 55, 0.22));
+  }
+}
+
+.animate-bobago-arrive {
+  animation: bobago-window-arrive 0.75s cubic-bezier(0.22, 1, 0.36, 1) 2;
+}
+
+@keyframes guest-gentle-sway {
+  0%, 100% {
+    transform: translateY(0px) rotate(-1.3deg);
+  }
+  50% {
+    transform: translateY(-1.8px) rotate(1.3deg);
+  }
+}
+
+.animate-guest-sway {
+  transform-origin: bottom center;
+  animation: guest-gentle-sway 3.2s ease-in-out infinite;
+}
+
+/* Soft custom scrollbar for bottom crafting/quiz cards */
+.thin-scroll::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: rgba(87, 207, 163, 0.45);
+  border-radius: 9999px;
+}
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Interactive Background Decor Hotspots (spring bounce + floating particles + toast) */
+@keyframes decor-spring-pop {
+  0% {
+    transform: scale(1) translateY(0px);
+  }
+  32% {
+    transform: scale(1.12) translateY(-4px);
+  }
+  65% {
+    transform: scale(0.97) translateY(1px);
+  }
+  100% {
+    transform: scale(1) translateY(0px);
+  }
+}
+
+@keyframes decor-particle-float {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 0px) scale(0.55) rotate(0deg);
+  }
+  18% {
+    opacity: 1;
+    transform: translate(calc(-50% + var(--dx, 0px) * 0.35), -10px) scale(1.1) rotate(var(--rot, 12deg));
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% + var(--dx, 0px)), var(--dy, -44px)) scale(0.85) rotate(calc(var(--rot, 12deg) * 2));
+  }
+}
+
+@keyframes decor-toast-rise {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 6px) scale(0.88);
+  }
+  18% {
+    opacity: 1;
+    transform: translate(-50%, -4px) scale(1.02);
+  }
+  78% {
+    opacity: 1;
+    transform: translate(-50%, -12px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -22px) scale(0.95);
+  }
+}
+
+.animate-decor-spring {
+  animation: decor-spring-pop 450ms cubic-bezier(0.22, 1.32, 0.36, 1) forwards;
+}
+
+.animate-decor-particle {
+  animation: decor-particle-float 820ms ease-out forwards;
+}
+
+.animate-decor-toast {
+  animation: decor-toast-rise 950ms ease-out forwards;
+}
+
+/* Safe-area bottom padding helper for mobile browser navigation bars */
+.pb-safe {
+  padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+}

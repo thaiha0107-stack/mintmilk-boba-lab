@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+10,6,V,mcq,Promoting __ ensures that men and women have the same rights and opportunities in education and work.,gender equality,child marriage,domestic violence,low-paying work,gender equality (n.phr): bình đẳng giới.
+10,6,V,mcq,A skilled __ must stay calm and focused during long operations in the hospital.,surgeon,secretary,shop assistant,firefighter,surgeon (n): bác sĩ phẫu thuật.
+10,6,V,mcq,Working as an __ requires rigorous flight training and strong decision-making under pressure.,airline pilot,office secretary,shop assistant,domestic worker,airline pilot (n.phr): phi công hàng không.
+10,6,V,mcq,Brave __ rushed into the burning building to rescue residents trapped on the upper floors.,firefighters,secretaries,shop assistants,surgeons,firefighter (n): lính cứu hỏa.
+10,6,V,mcq,Both men and women can become caring __ teachers who help young children learn through play.,kindergarten,surgical,domestic,aviation,"kindergarten (n): trường mẫu giáo, mầm non."
+10,6,V,mcq,Keeping girls in secondary school is one of the best ways to prevent __ in rural communities.,child marriage,equal pay,career growth,flexible work,prevent child marriage: ngăn chặn nạn tảo hôn.
+10,6,V,mcq,Community hotlines and shelters provide urgent support for women suffering from __.,domestic violence,gender equality,equal access,career success,suffer from domestic violence: chịu đựng bạo lực gia đình.
+10,6,V,mcq,No teenager should ever be __ to leave school early against their will.,forced,encouraged,allowed,persuaded,force sb to do sth: ép buộc ai làm gì trái ý muốn.
+10,6,V,mcq,Community leaders tried to __ parents to let their daughters finish high school.,persuade,force,eliminate,violate,persuade sb to do sth: thuyết phục ai làm gì bằng lý lẽ.
+10,6,V,mcq,Strong policies and education are needed to __ gender bias in hiring and promotion.,eliminate,encourage,persuade,allow,"eliminate (v): xóa bỏ hoàn toàn, triệt tiêu tận gốc."
+10,6,V,mcq,"Construction workers earn a weekly __, while university lecturers receive a monthly __.",wage / salary,salary / wage,fee / wage,fine / salary,wage (tiền công trả theo giờ/tuần) vs. salary (tiền lương cố định theo tháng/năm).
+10,6,V,mcq,"A general __ treats common illnesses with medicine, whereas a __ performs operations.",physician / surgeon,surgeon / physician,secretary / pilot,officer / surgeon,physician (bác sĩ nội khoa) vs. surgeon (bác sĩ phẫu thuật).
+10,6,V,mcq,Firefighters must maintain excellent __ strength to carry heavy rescue gear.,physical,mental,surgical,domestic,"physical strength: sức mạnh thể chất, thể lực."
+10,6,V,mcq,Offering __ working hours helps both mothers and fathers balance career and family life.,flexible,violent,unequal,harmful,flexible working hours: giờ làm việc linh hoạt.
+10,6,V,mcq,Female executives continue to break the glass __ in global technology firms.,ceiling,floor,wall,window,Idiom: break the glass ceiling (phá vỡ rào cản thăng tiến vô hình của phụ nữ).
+10,6,W,mcq,Achieving true __ in the workplace means men and women have the same chance to advance.,equality,equal,equally,equalize,Sau tính từ 'true' cần danh từ: equality (sự bình đẳng).
+10,6,W,mcq,Employers must not __ against candidates on the basis of gender or marital status.,discriminate,discrimination,discriminatory,discriminated,Sau 'must not' cần động từ nguyên mẫu: discriminate (phân biệt đối xử).
+10,6,W,mcq,Fair __ of all staff members builds trust and boosts team morale.,treatment,treat,treatable,treating,Sau tính từ 'Fair' cần danh từ: treatment (sự đối xử).
+10,6,W,mcq,Positive __ from parents gives teenagers the confidence to try challenging careers.,encouragement,encourage,encouraging,encouragingly,"Sau tính từ 'Positive' cần danh từ: encouragement (sự khuyến khích, động viên)."
+10,6,W,mcq,She wrote a __ essay explaining why women should be represented in parliament.,persuasive,persuade,persuasion,persuasively,Trước danh từ 'essay' cần tính từ: persuasive (có sức thuyết phục).
+10,6,W,mcq,Good nurses care for patients calmly and __ even during busy hospital shifts.,patiently,patient,patience,impatient,Trạng từ patiently (một cách kiên nhẫn) song song với calmly bổ nghĩa cho 'care'.
+10,6,G,mcq,Boys and girls must be treated __ at home and at school regardless of gender.,equally,equal,equality,unequal,Bổ nghĩa cho động từ 'be treated' cần trạng từ: equally (một cách bình đẳng).
+10,6,V,fill,"More women are choosing to __ careers in science, technology, and aviation.",pursue,,,,Collocation: pursue a career (theo đuổi sự nghiệp).
+10,6,V,fill,Schools play a vital role in __ gender equality among teenagers.,promoting,,,,Collocation: promote gender equality (thúc đẩy bình đẳng giới).
+10,6,V,fill,Every child should __ equal access to free primary and secondary education.,have,,,,Cụm từ cố định: have equal access to (tiếp cận bình đẳng với).
+10,6,V,fill,Modern families share both __ and household chores so neither partner is overburdened.,childcare,,,,"childcare (n): việc chăm sóc, nuôi dạy con nhỏ."
+10,6,G,fill,Leadership roles in modern companies are suitable __ both men and women.,for,,,,Cấu trúc: be suitable for sb/sth (phù hợp với ai/cái gì).
+10,6,G,fill,No young girl should be forced __ early marriage against her wishes.,into,,,,Cấu trúc: be forced into sth (bị ép buộc vào việc gì).
+10,6,W,fill,Kindergarten teachers need great __ when caring for young children.,patience,,,,Sau tính từ 'great' cần danh từ: patience (sự kiên nhẫn).
+10,6,W,fill,Working hours can be arranged __ so parents can balance work and family.,flexibly,,,,Bổ nghĩa cho động từ 'arranged' cần trạng từ: flexibly (một cách linh hoạt).
+10,6,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'bác sĩ phẫu thuật': s / u / r / g / e / o / n,surgeon,,,,surgeon (n) /ˈsɜːdʒən/: bác sĩ phẫu thuật.
+10,6,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'sự phân biệt đối xử': d / i / s / c / r / i / m / i / n / a / t / i / o / n,discrimination,,,,discrimination (n) /dɪˌskrɪmɪˈneɪʃn/: sự phân biệt đối xử.
+10,6,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'xóa bỏ, loại trừ': e / l / i / m / i / n / a / t / e",eliminate,,,,"eliminate (v) /ɪˈlɪmɪneɪt/: xóa bỏ, loại trừ."
+10,6,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'lính cứu hỏa': f / i / r / e / f / i / g / h / t / e / r,firefighter,,,,firefighter (n) /ˈfaɪəfaɪtə(r)/: lính cứu hỏa.
+10,6,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'thuyết phục': p / e / r / s / u / a / d / e,persuade,,,,persuade (v) /pəˈsweɪd/: thuyết phục.
+10,6,V,listen,equality,equality,,,,equality /iˈkwɒləti/ (n): sự bình đẳng.
+10,6,V,listen,secretary,secretary,,,,secretary /ˈsekrətri/ (n): thư ký.
+10,6,V,listen,flexible,flexible,,,,"flexible /ˈfleksəbl/ (adj): linh hoạt, mềm dẻo."
+10,6,V,listen,victim,victim,,,,victim /ˈvɪktɪm/ (n): nạn nhân.
+10,6,V,listen,physical,physical,,,,"physical /ˈfɪzɪkl/ (adj): thuộc thể chất, thể lực."

@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+12,2,V,mcq,"Japanese __ includes dishes such as sushi and sashimi, which have become popular around the world.",cuisine,costume,lifestyle,custom,"cuisine (n): nền ẩm thực, phong cách nấu ăn."
+12,2,V,mcq,"The international festival celebrates the cultural __ of the city, bringing together people from over 50 backgrounds.",diversity,confusion,origin,identity,cultural diversity: sự đa dạng văn hóa.
+12,2,V,mcq,"Many people regard language as a key part of a nation's __, linking generations through shared stories.",identity,popularity,trend,speciality,cultural/national identity: bản sắc văn hóa/dân tộc.
+12,2,V,mcq,"When moving to a foreign country, many international students experience __ due to strange food and local habits.",culture shock,culture exchange,culture festivity,cultural diversity,culture shock: cú sốc văn hóa (sự bỡ ngỡ khi tiếp xúc nền văn hóa khác).
+12,2,V,mcq,Giving lucky money to children during Tet is a traditional __ in Viet Nam.,custom,habit,costume,lifestyle,"custom (n): phong tục, tập quán của cộng đồng; habit là thói quen cá nhân."
+12,2,V,mcq,"At the school's Halloween event, students wore creative __ inspired by characters from different stories.",costumes,customs,origins,identities,"costume (n): trang phục cho dịp lễ, vai diễn hoặc truyền thống."
+12,2,V,mcq,"On a visit to Hue, try bun bo Hue, a local __ for which the city is particularly well known.",speciality,ingredient,staple,cuisine,"speciality (n): đặc sản, món ăn đặc trưng của một địa phương."
+12,2,V,mcq,"Rice is a __ food in many Asian countries, forming a regular part of everyday meals.",staple,popular,cultural,traditional,"staple food: thực phẩm chính, thiết yếu."
+12,2,V,mcq,The audience was __ by the colourful dance performance at the international cultural festival.,captivated,identified,appreciated,confused,"captivate (v): làm say mê, thu hút mạnh (be captivated by)."
+12,2,V,mcq,International festivals help students __ cultural differences by letting them try new traditions.,appreciate,captivate,celebrate,interact,"appreciate (v): trân trọng, hiểu và đánh giá cao."
+12,2,V,mcq,A welcoming smile can help a new student feel more comfortable despite the language __.,barrier,pattern,tradition,feature,language barrier: rào cản ngôn ngữ.
+12,2,V,mcq,Making friends with local students is a great way to __ culture shock.,overcome,captivate,experience,appreciate,overcome culture shock: vượt qua cú sốc văn hóa.
+12,2,W,mcq,"Ha Noi is becoming an increasingly __ city, with communities and cuisines from many countries.",multicultural,cultural,culturally,culture,multicultural (adj): đa văn hóa (có nhiều nền văn hóa cùng hiện diện).
+12,2,W,mcq,__ has opened up fashion to a variety of styles and influences from around the world.,Globalisation,Globalise,Globally,Global,Cần danh từ làm chủ ngữ: Globalisation (sự toàn cầu hóa).
+12,2,W,mcq,"To attract more customers, the international restaurant decided to __ its menu with local ingredients.",diversify,diversity,diverse,diversely,Sau 'decided to' cần động từ nguyên mẫu: diversify (đa dạng hóa).
+12,2,W,mcq,The cultural centre hopes to __ local folk music through free concerts and school workshops.,popularise,popularity,popular,popularly,Sau 'hopes to' cần động từ nguyên mẫu: popularise (làm cho phổ biến).
+12,2,W,mcq,The celebration was __ a small community event before attracting international visitors.,originally,originate,original,origin,"Cần trạng từ bổ nghĩa cho mệnh đề: originally (ban đầu, nguyên bản)."
+12,2,W,mcq,The exchange students were __ by the unfamiliar greeting and asked their host to explain it.,confused,confusing,confusion,confuse,confused (adj): cảm thấy bối rối (miêu tả cảm xúc của người).
+12,2,V,mcq,"After being featured at the cultural festival, the small restaurant began to __ popularity among families.",gain,make,do,take,"Collocation: gain popularity (trở nên phổ biến, được ưa chuộng hơn)."
+12,2,V,mcq,The international food festival offers a wide __ of dishes to satisfy local tastes.,range,level,amount,choice,Collocation: a wide range of dishes (nhiều món ăn đa dạng).
+12,2,V,mcq,"At the start of the exchange event, the host will __ introductions so visitors can meet the guides.",make,have,take,get,Collocation: make introductions (giới thiệu mọi người với nhau).
+12,2,V,mcq,The festival brochure says the performance __ an ancient harvest tradition.,has its roots in,comes up with,keeps up with,fits in with,Cụm từ cố định: have its roots in sth (có nguồn gốc sâu xa từ).
+12,2,G,fill,"Thanks to the Internet, young people can easily keep up __ the latest fashion trends.",with,,,,Phrasal verb: keep up with trends (bắt kịp các xu hướng).
+12,2,G,fill,One of the best ways to deal __ culture shock is to keep an open mind.,with,,,,Phrasal verb: deal with culture shock (ứng phó với cú sốc văn hóa).
+12,2,G,fill,Some historians believe that Songkran traditions originate __ Buddhist practices.,from,,,,Cấu trúc: originate from/in (bắt nguồn từ / xuất hiện đầu tiên tại).
+12,2,G,fill,Learning about British culture will help you understand how to interact __ local people.,with,,,,"Cấu trúc: interact with people (giao tiếp, tương tác với mọi người)."
+12,2,G,fill,"In __ to local dishes, the festival offers food from several other countries.",addition,,,,"Cụm từ cố định: in addition to + N/V-ing (ngoài, bên cạnh)."
+12,2,V,fill,Visitors to the Vietnamese booth can watch a traditional performance of __ dancing.,bamboo,,,,bamboo dancing: nhảy sạp (trò chơi/điệu múa truyền thống).
+12,2,V,fill,__ of war is a traditional game that requires physical strength and teamwork.,Tug,,,,tug of war: trò chơi kéo co.
+12,2,V,fill,The artist's designs show a creative __ of local patterns and modern materials.,blend,,,,"blend (n, v): sự pha trộn, kết hợp."
+12,2,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'nền ẩm thực': c / u / i / s / i / n / e,cuisine,,,,"cuisine (n) /kwɪˈziːn/: nền ẩm thực, phong cách nấu ăn."
+12,2,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'đặc sản': s / p / e / c / i / a / l / i / t / y,speciality,,,,"speciality (n) /ˌspeʃiˈæləti/: đặc sản, món ăn đặc trưng."
+12,2,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'bản sắc, danh tính': i / d / e / n / t / i / t / y",identity,,,,"identity (n) /aɪˈdentəti/: bản sắc, danh tính."
+12,2,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'phong tục, tập quán': c / u / s / t / o / m",custom,,,,"custom (n) /ˈkʌstəm/: phong tục, tập quán."
+12,2,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'nguồn gốc, xuất xứ': o / r / i / g / i / n",origin,,,,"origin (n) /ˈɒrɪdʒɪn/: nguồn gốc, xuất xứ."
+12,2,V,listen,multicultural,multicultural,,,,multicultural /ˌmʌltiˈkʌltʃərəl/ (adj): đa văn hóa.
+12,2,V,listen,globalisation,globalisation,,,,globalisation /ˌɡləʊbəlaɪˈzeɪʃən/ (n): sự toàn cầu hóa.
+12,2,V,listen,appreciate,appreciate,,,,"appreciate /əˈpriːʃieɪt/ (v): trân trọng, đánh giá cao."
+12,2,V,listen,captivate,captivate,,,,"captivate /ˈkæptɪveɪt/ (v): làm say mê, thu hút mạnh."
+12,2,V,listen,celebrate,celebrate,,,,"celebrate /ˈselɪbreɪt/ (v): ăn mừng, kỷ niệm."

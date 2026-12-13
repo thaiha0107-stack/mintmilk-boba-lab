@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+11,7,V,mcq,Many __ visit national education fairs in the spring to compare university and vocational courses.,school-leavers,mechanics,brochures,doctorates,school-leaver (n): học sinh vừa tốt nghiệp THPT.
+11,7,V,mcq,"Instead of studying four years of theory, Nam chose a two-year __ to learn car repair while earning a wage.",apprenticeship,doctorate,curriculum,internship,apprenticeship (n): chương trình học nghề dài hạn có hưởng lương.
+11,7,V,mcq,We collected several colourful __ at the university open day to compare course lengths and scholarships.,brochures,salaries,trades,syllabuses,"brochure (n): tờ gấp giới thiệu khóa học, trường học."
+11,7,V,mcq,Vocational schools focus heavily on __ training in modern workshops so trainees can operate real tools.,hands-on,formal,academic,theoretical,"hands-on (adj): thực hành trực tiếp, thực tiễn."
+11,7,V,mcq,"After completing her bachelor's and master's degrees, Dr. Linh spent four years researching to earn a __.",doctorate,certificate,diploma,brochure,"doctorate (n): bằng tiến sĩ (PhD), bậc học cao nhất ở đại học."
+11,7,V,mcq,"Because annual __ at private universities are high, many talented students apply for scholarships.",tuition fees,entrance exams,education fairs,weekly wages,tuition fee (np): học phí trả cho việc giảng dạy tại trường.
+11,7,V,mcq,Completing a summer __ at a local software company gave Minh office experience before graduating.,internship,apprenticeship,graduation,curriculum,internship (n): kỳ thực tập ngắn hạn của sinh viên đại học tại doanh nghiệp.
+11,7,V,mcq,Learning a skilled __ such as plumbing or electrical repair can lead to stable employment right after school.,trade,degree,doctorate,syllabus,"trade (n): nghề thủ công / nghề kỹ thuật (điện, mộc, sửa xe)."
+11,7,V,mcq,"After completing a six-week barista course, Tuan received an official __ that helped him find cafe work.",certificate,doctorate,degree,curriculum,certificate (n): chứng chỉ khóa học ngắn hạn (khác với degree là bằng đại học).
+11,7,V,mcq,Full-time software engineers receive a competitive monthly __ plus annual performance bonuses.,salary,wage,tuition,allowance,salary (n): tiền lương cố định trả theo tháng/năm; wage trả theo giờ/tuần.
+11,7,V,mcq,Please review the Biology __ uploaded on the portal to check the lab schedule and midterm exam dates.,syllabus,curriculum,brochure,diploma,syllabus (n): đề cương chi tiết của một môn học cụ thể; curriculum là chương trình toàn trường.
+11,7,V,mcq,Most __ live in campus dormitories while studying for their first university degree.,undergraduates,graduates,postgraduates,educators,undergraduate (n): sinh viên đang học đại học (chưa tốt nghiệp).
+11,7,V,mcq,"Standing __ right before graduation, many Grade 12 students struggle to choose between university and a trade.",at a crossroads,in charge of,on their own,in the spotlight,"Idiom: at a crossroads (đứng trước ngã rẽ quan trọng, phải đưa ra quyết định lớn)."
+11,7,V,mcq,"As a brand-new automotive apprentice, Huy spent two weeks watching senior mechanics to __.",learn the ropes,burn the midnight oil,take a gap year,drop out of school,Idiom: learn the ropes (học hỏi những điều cơ bản của công việc/nghề mới).
+11,7,V,mcq,Even a short summer internship at a major firm can help young graduates __ in a competitive industry.,get their foot in the door,burn the midnight oil,stand at a crossroads,drop out of college,Idiom: get one's foot in the door (có bước khởi đầu thuận lợi vào một ngành/công ty).
+11,7,W,mcq,Moving to a dormitory in another city helps teenagers learn to live and make decisions __.,independently,independent,independence,dependent,Bổ nghĩa cho động từ 'live and make decisions' cần trạng từ: independently (một cách độc lập).
+11,7,W,mcq,Practical IT diplomas and language certificates make young job seekers far more __ today.,employable,employ,employer,employment,"Cấu trúc 'make + O + adj': employable (dễ xin việc, có khả năng được tuyển dụng)."
+11,7,W,mcq,All applicants must be formally __ in electrical safety before operating high-voltage systems.,qualified,qualify,qualification,unqualified,"Cấu trúc 'be qualified in': đủ trình độ, đủ tiêu chuẩn chuyên môn."
+11,7,W,mcq,Effective time __ is essential for students who want to balance part-time jobs and lectures.,management,manage,manager,manageable,Cụm danh từ cố định: time management (kỹ năng quản lý thời gian).
+11,7,W,mcq,This six-month culinary course is designed __ for school-leavers who want to work in hotel kitchens.,specifically,specific,specify,specification,Bổ nghĩa cho động từ 'designed' cần trạng từ: specifically (được thiết kế riêng/cụ thể).
+11,7,W,mcq,"Although she was only a summer intern, Mai handled every client request __.",professionally,profession,professional,unprofessional,Bổ nghĩa cho động từ 'handled' cần trạng từ: professionally (một cách chuyên nghiệp).
+11,7,G,mcq,She enrolled in an evening web-design course with a view to __ a front-end developer next year.,becoming,become,became,have become,Cấu trúc cố định: with a view to + V-ing (với mục đích để làm gì).
+11,7,V,fill,"Before choosing between university and vocational training, students should __ an informed decision.",make,,,,Collocation: make an informed decision (đưa ra quyết định sáng suốt có đủ thông tin).
+11,7,V,fill,Some European school-leavers choose to __ a gap year to volunteer abroad before university.,take,,,,Collocation: take a gap year (nghỉ một năm trước đại học để trải nghiệm).
+11,7,V,fill,Not all students want to __ higher education immediately; many prefer technical colleges.,pursue,,,,Collocation: pursue higher education (theo đuổi giáo dục đại học/bậc cao).
+11,7,V,fill,"To be admitted to the nursing programme, applicants must __ all entry requirements.",meet,,,,Collocation: meet entry requirements (đáp ứng các yêu cầu đầu vào).
+11,7,G,fill,"Despite tough competition, Linh succeeded __ winning a full scholarship to study in Germany.",in,,,,Cấu trúc: succeed in + V-ing (thành công trong việc gì; khác 'pass' không có giới từ).
+11,7,G,fill,Financial pressure and poor time management cause some students to drop __ of university.,out,,,,Phrasal verb: drop out of university/school (bỏ học giữa chừng).
+11,7,G,fill,The senior chef is in charge __ supervising six culinary apprentices every morning.,of,,,,"Cụm giới từ: in charge of + V-ing/N (phụ trách, chịu trách nhiệm quản lý)."
+11,7,W,fill,"After three years of hard work, Tuan __ completed his automotive apprenticeship.",successfully,,,,Bổ nghĩa cho động từ 'completed' cần trạng từ: successfully (một cách thành công).
+11,7,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'chương trình học nghề': a / p / p / r / e / n / t / i / c / e / s / h / i / p,apprenticeship,,,,"apprenticeship (n) /əˈpren.tɪs.ʃɪp/: chương trình học nghề, thực tập nghề có lương."
+11,7,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'bằng cấp, chứng chỉ chuyên môn': q / u / a / l / i / f / i / c / a / t / i / o / n",qualification,,,,"qualification (n) /ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/: bằng cấp, chứng chỉ chuyên môn."
+11,7,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'chương trình giảng dạy': c / u / r / r / i / c / u / l / u / m,curriculum,,,,curriculum (n) /kəˈrɪk.jə.ləm/: chương trình giảng dạy.
+11,7,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'kỳ thực tập': i / n / t / e / r / n / s / h / i / p,internship,,,,internship (n) /ˈɪn.tɜːn.ʃɪp/: kỳ thực tập của sinh viên tại doanh nghiệp.
+11,7,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'thuộc dạy nghề, hướng nghiệp': v / o / c / a / t / i / o / n / a / l",vocational,,,,vocational (adj) /vəʊˈkeɪ.ʃən.əl/: thuộc dạy nghề (vocational school).
+11,7,V,listen,doctorate,doctorate,,,,doctorate /ˈdɒk.tər.ət/ (n): bằng tiến sĩ (PhD).
+11,7,V,listen,brochure,brochure,,,,"brochure /ˈbrəʊ.ʃər/ (n): tờ gấp giới thiệu khóa học, trường học."
+11,7,V,listen,mechanic,mechanic,,,,"mechanic /məˈkæn.ɪk/ (n): thợ cơ khí, thợ sửa chữa máy móc/xe cộ."
+11,7,V,listen,academic,academic,,,,"academic /ˌæk.əˈdem.ɪk/ (adj): thuộc về học thuật, mang tính lý thuyết."
+11,7,V,listen,graduation,graduation,,,,"graduation /ˌɡrædʒ.uˈeɪ.ʃən/ (n): lễ tốt nghiệp, sự tốt nghiệp."

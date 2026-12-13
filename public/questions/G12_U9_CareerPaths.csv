@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+12,9,V,mcq,"Robotics is a __ field, and many students are __ by how intelligent machines operate.",fascinating / fascinated,fascinated / fascinating,obsolete / automated,outgoing / passionate,"fascinating (thú vị, hấp dẫn — mô tả sự vật) vs. fascinated (bị cuốn hút — mô tả cảm xúc người)."
+12,9,V,mcq,"As self-service kiosks and AI tools spread, some routine clerical jobs may become __ over the next decade.",obsolete,old-fashioned,outgoing,passionate,"obsolete (adj): lỗi thời, không còn được sử dụng do bị công nghệ mới thay thế."
+12,9,V,mcq,"Honesty and reliability show strong __, while a friendly smile reflects an outgoing __.",character / personality,personality / character,specialty / position,reference / occupation,character (phẩm chất đạo đức cốt lõi) vs. personality (nét tính cách giao tiếp bên ngoài).
+12,9,V,mcq,You should attach your __ summarising your education and write a short __ explaining why you want the role.,CV / application letter,application letter / CV,reference / occupation,position / specialty,"CV (bản tóm tắt học vấn, kỹ năng) vs. application letter (thư xin việc trình bày lý do ứng tuyển)."
+12,9,V,mcq,Data analysts and cybersecurity specialists are currently __ across many fast-growing industries.,in demand,on demand,out of order,by chance,in demand (đang có nhu cầu cao trên thị trường) vs. on demand (theo yêu cầu người dùng).
+12,9,V,mcq,Many university students work as a part-time __ to help secondary learners with maths or English after school.,tutor,barista,childminder,adviser,tutor (n): gia sư dạy kèm riêng hoặc nhóm nhỏ.
+12,9,V,mcq,A responsible __ looks after young children at home and keeps them safe while parents are at work.,childminder,barista,tutor,referee,childminder (n): người trông trẻ.
+12,9,V,mcq,Working as a __ in a busy specialty café teaches young staff how to prepare coffee drinks courteously.,barista,tutor,childminder,adviser,barista (n): nhân viên pha chế cà phê.
+12,9,V,mcq,A __ is a teacher or former manager who can comment on your skills and character when you apply for a job.,reference,position,specialty,CV,reference (n): người giới thiệu / thư giới thiệu nhận xét năng lực.
+12,9,V,mcq,"Active listening, adaptability, and teamwork are key __ that employers value across almost every sector.",soft skills,spare parts,career paths,work experiences,soft skills (n.phr): các kỹ năng mềm.
+12,9,V,mcq,"Students should __ their personal interests, skills, and job market trends when choosing a career.",take into account,go in for,look down on,cut down on,"Idiom: take sth into account (cân nhắc, xem xét kỹ yếu tố gì)."
+12,9,W,mcq,Strong __ helps workers adjust smoothly when a company introduces new software or changes team roles.,adaptability,adapt,adaptable,adaptably,Sau tính từ 'Strong' cần danh từ: adaptability (khả năng thích nghi).
+12,9,W,mcq,Many repetitive factory and office tasks are now __ to save time and increase accuracy.,automated,automate,automation,automatically,automated (adj): được tự động hóa.
+12,9,W,mcq,You need genuine __ for your chosen field if you want to stay motivated through difficult stages.,passion,passionate,passionately,passionless,Sau tính từ 'genuine' cần danh từ: passion (niềm đam mê).
+12,9,W,mcq,Some career advisers recommend choosing a __ early so students can build deep knowledge in one area.,specialty,special,specially,specialise,"specialty (n): chuyên ngành, chuyên môn sâu."
+12,9,W,mcq,You should give careful __ to your strengths and interests before choosing a university major.,consideration,consider,considerable,considerably,give careful consideration to: cân nhắc kỹ lưỡng điều gì.
+12,9,G,mcq,Many teenagers feel pressured to __ their parents' high expectations when choosing a university major.,live up to,cut down on,get on with,put up with,Three-word phrasal verb: live up to (đáp ứng kỳ vọng của ai).
+12,9,G,mcq,The company plans to __ printing costs this year by switching to digital documents.,cut down on,live up to,get on with,go in for,"Three-word phrasal verb: cut down on (cắt giảm, giảm bớt)."
+12,9,G,mcq,Being able to __ your coworkers well makes teamwork much easier and more pleasant.,get on with,cut down on,live up to,put up with,"Three-word phrasal verb: get on with (hòa hợp, có mối quan hệ tốt với)."
+12,9,G,mcq,Nobody wants to __ constant noise or unfair treatment in a workplace.,put up with,get on with,live up to,go in for,Three-word phrasal verb: put up with (chịu đựng điều khó chịu).
+12,9,G,mcq,It is unfair to __ people who choose vocational training instead of a university degree.,look down on,keep up with,look forward to,get on with,Three-word phrasal verb: look down on (coi thường người khác).
+12,9,G,mcq,Nurses and IT specialists must __ new skills and medical knowledge throughout their careers.,keep up with,look down on,put up with,get through to,"Three-word phrasal verb: keep up with (theo kịp, cập nhật kiến thức mới)."
+12,9,V,fill,Students should __ a career path that matches their strengths rather than following crowd pressure.,pursue,,,,pursue a career path: theo đuổi con đường sự nghiệp.
+12,9,V,fill,Soft skills help young workers __ quickly to new tools and changing workplace routines.,adapt,,,,"adapt to (v): thích nghi, thay đổi cho phù hợp."
+12,9,V,fill,"Before applying for a __ as a teaching assistant, Mai asked her English teacher to be a reference.",position,,,,"position (n): vị trí việc làm, chức vụ."
+12,9,V,fill,Someone with an __ personality usually enjoys talking to new people and working in teams.,outgoing,,,,"outgoing personality: tính cách cởi mở, hướng ngoại."
+12,9,G,fill,Minh is passionate __ becoming a software developer because he loves solving logical problems.,about,,,,"Cấu trúc: be passionate about sth (say mê, nhiệt huyết về điều gì)."
+12,9,G,fill,Many students write 'References available __ request' at the bottom of their CV.,upon,,,,Cụm giới từ cố định: available upon request (cung cấp khi được yêu cầu).
+12,9,G,fill,I really look forward __ starting my internship at the design studio next month.,to,,,,"Three-word phrasal verb: look forward to + V-ing (mong đợi, trông chờ)."
+12,9,W,fill,"After __ from vocational college, Lan found a job as a junior graphic designer.",graduating,,,,Sau giới từ 'After' dùng danh động từ: graduating (tốt nghiệp).
+12,9,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'cực kỳ thú vị, hấp dẫn': f / a / s / c / i / n / a / t / i / n / g",fascinating,,,,fascinating (adj) /ˈfæsɪneɪtɪŋ/: cực kỳ thú vị và hấp dẫn.
+12,9,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'lỗi thời, không còn dùng': o / b / s / o / l / e / t / e",obsolete,,,,"obsolete (adj) /ˈɒbsəliːt/: lỗi thời, không còn được sử dụng."
+12,9,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'chuyên ngành, chuyên môn sâu': s / p / e / c / i / a / l / t / y",specialty,,,,"specialty (n) /ˈspeʃəlti/: chuyên ngành, chuyên môn sâu."
+12,9,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'người giới thiệu, thư giới thiệu': r / e / f / e / r / e / n / c / e",reference,,,,reference (n) /ˈrefrəns/: người giới thiệu / thư giới thiệu.
+12,9,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'nhân viên pha chế cà phê': b / a / r / i / s / t / a,barista,,,,barista (n) /bəˈriːstə/: nhân viên pha chế cà phê.
+12,9,V,listen,character,character,,,,"character /ˈkærəktə(r)/ (n): phẩm chất, đặc điểm tính cách."
+12,9,V,listen,passion,passion,,,,"passion /ˈpæʃn/ (n): niềm đam mê, sự say mê."
+12,9,V,listen,pursue,pursue,,,,"pursue /pəˈsjuː/ (v): theo đuổi sự nghiệp, đam mê."
+12,9,V,listen,tutor,tutor,,,,"tutor /ˈtjuːtə(r)/ (n): gia sư, giáo viên dạy kèm."
+12,9,V,listen,adapt,adapt,,,,"adapt /əˈdæpt/ (v): thay đổi cho phù hợp, thích nghi."

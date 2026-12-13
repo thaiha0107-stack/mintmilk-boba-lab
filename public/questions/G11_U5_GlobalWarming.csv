@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+11,5,V,mcq,Forests play an indispensable role in slowing global warming because trees naturally __ large amounts of carbon dioxide.,absorb,release,trap,emit,"absorb (v): hấp thụ (khí CO2, nhiệt lượng)."
+11,5,V,mcq,"When organic rubbish decomposes in an overcrowded __, it produces huge quantities of methane gas.",landfill,leaflet,atmosphere,crop,"landfill (n): bãi rác, bãi chôn lấp rác thải."
+11,5,V,mcq,"Burning wood, coal, and other __ indoors for cooking generates thick smoke that damages human lungs.",solid fuels,polar ice caps,sea levels,human activities,"solid fuel (np): nhiên liệu rắn (than, củi, gỗ)."
+11,5,V,mcq,"Because dark __ particles settle on white snow and ice, they absorb sunlight and accelerate polar melting.",soot,crop,balance,leaflet,"soot (n): bồ hóng, muội than (black carbon)."
+11,5,V,mcq,"Greenhouse gases act like a glass roof in the Earth's __, preventing heat from escaping back into space.",atmosphere,landfill,farming,waste,atmosphere (n): bầu khí quyển.
+11,5,V,mcq,"Cows and other livestock produce large quantities of __ during digestion, making agriculture a major source of emissions.",methane,coal,leaflet,balance,methane (n): khí mê-tan (CH4).
+11,5,V,mcq,"Although today's __ is unusually cool, the long-term climate of this region has warmed steadily over fifty years.",weather,climate,atmosphere,warming,weather: thời tiết ngắn hạn (hôm nay); climate: khí hậu trung bình trong thời gian dài.
+11,5,V,mcq,"Rising ocean temperatures directly __ coral reefs, causing widespread bleaching across tropical seas.",affect,effect,impact on,consequence,"affect (v): tác động, ảnh hưởng trực tiếp đến ai/cái gì (không đi với 'on'); effect là danh từ."
+11,5,V,mcq,Fine soot from old diesel engines is a toxic air __ that can enter human lungs and bloodstream.,pollutant,pollution,rubbish,litter,"pollutant (n, đếm được): chất gây ô nhiễm cụ thể; pollution (không đếm được) chỉ tình trạng ô nhiễm."
+11,5,V,mcq,Global sea levels are predicted to __ by up to one metre by 2100 if ice sheets keep melting.,rise,raise,lift,grow,"rise (nội động từ): tự tăng lên, dâng lên (không có tân ngữ phía sau); raise cần tân ngữ."
+11,5,V,mcq,Large-scale __ projects are helping restore native trees to hillsides that were cleared decades ago.,reforestation,deforestation,emission,pollution,reforestation (n): sự tái trồng rừng; deforestation (n): nạn phá rừng.
+11,5,V,mcq,"To slow down climate change, every household should __ its daily use of electricity and single-use plastics.",cut down on,give off,die out,run out of,"cut down on / cut back on: cắt giảm (khí thải, điện năng, đồ nhựa)."
+11,5,V,mcq,Burning coal in thermal power plants __ enormous amounts of carbon dioxide and sulphur dioxide.,gives off,cuts down,switches to,relies on,"give off: tỏa ra, thải ra (khí, mùi, nhiệt)."
+11,5,V,mcq,"If polar sea ice disappears completely, many Arctic species such as polar bears could __ within a century.",die out,dispose of,suffer from,lead to,"die out: tuyệt chủng, biến mất hoàn toàn."
+11,5,V,mcq,"Because fossil fuels are non-renewable, humanity will eventually __ oil and coal reserves.",run out of,cut down on,contribute to,switch to,"run out of: cạn kiệt, hết sạch nguồn cung."
+11,5,V,mcq,"One student recycling plastic bottles may seem like __, yet collective action from millions creates real change.",a drop in the ocean,a wake-up call,the tip of the iceberg,weathering the storm,Idiom: a drop in the ocean = muối bỏ bể (quá nhỏ bé so với vấn đề lớn).
+11,5,V,mcq,Melting mountain glaciers are just __; hidden permafrost thaw could release billions of tonnes of methane.,the tip of the iceberg,a drop in the ocean,a wake-up call,a carbon footprint,Idiom: the tip of the iceberg = phần nổi của tảng băng chìm (phần nhỏ của vấn đề lớn).
+11,5,W,mcq,Governments around the world are investing heavily in __ energy sources such as solar and wind power.,renewable,renew,renewal,renewed,renewable (adj): có thể tái tạo (bổ nghĩa cho danh từ 'energy sources').
+11,5,W,mcq,Industrialised countries are largely __ for the majority of historical greenhouse gas emissions.,responsible,responsibility,responsibly,irresponsible,Cấu trúc: be responsible for (chịu trách nhiệm cho).
+11,5,W,mcq,"Severe floods destroyed thousands of hectares of farmland; __, local food prices rose sharply.",consequently,consequence,consequent,consequences,"consequently (adv): do đó, hậu quả là (trạng từ nối đứng giữa dấu chấm phẩy và dấu phẩy)."
+11,5,W,mcq,Many __ are urging world leaders to phase out coal-fired power stations before 2035.,environmentalists,environment,environmental,environmentally,Sau 'Many' và động từ số nhiều 'are urging' cần danh từ chỉ người số nhiều: environmentalists (các nhà môi trường học).
+11,5,W,mcq,Excessive greenhouse gases have created a dangerous __ in the Earth's natural climate system.,imbalance,balance,balanced,unbalanced,Sau mạo từ 'a' và tính từ 'dangerous' cần danh từ: imbalance (sự mất cân bằng).
+11,5,G,fill,Many developing economies still rely heavily __ coal for affordable electricity generation.,on,,,,Cấu trúc: rely on / depend on (phụ thuộc vào).
+11,5,G,fill,Millions of coastal residents are __ risk of losing their homes as ocean waters climb higher.,at,,,,Cụm giới từ cố định: at risk of (có nguy cơ gặp rủi ro; lưu ý 'in danger of' đi với 'in').
+11,5,G,fill,Organic kitchen scraps should be disposed __ properly through composting rather than sent to landfills.,of,,,,"Phrasal verb: dispose of (xử lý, vứt bỏ rác thải đúng cách)."
+11,5,G,fill,Rising greenhouse gas emissions directly lead __ more frequent heatwaves and coastal storms.,to,,,,"Phrasal verb: lead to / result in (dẫn đến, gây ra hậu quả)."
+11,5,V,fill,World leaders must __ urgent action today to keep global warming below the 1.5°C threshold.,take,,,,Collocation: take (urgent) action (hành động khẩn cấp).
+11,5,V,fill,Students distributed hundreds of colourful __ around the neighbourhood to educate residents about recycling.,leaflets,,,,leaflet (n): tờ rơi tuyên truyền bảo vệ môi trường.
+11,5,V,fill,Heat-trapping gases __ heat from the sun in the atmosphere and prevent it from escaping into space.,trap,,,,"trap (v): giữ lại, chặn lại nhiệt lượng."
+11,5,W,fill,More young consumers are choosing __ friendly products made from recycled materials.,environmentally,,,,environmentally friendly: thân thiện với môi trường (trạng từ bổ nghĩa cho tính từ).
+11,5,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'nạn phá rừng': d / e / f / o / r / e / s / t / a / t / i / o / n,deforestation,,,,deforestation (n) /ˌdiː.fɒr.ɪˈsteɪ.ʃən/: nạn phá rừng.
+11,5,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'hậu quả, hệ lụy': c / o / n / s / e / q / u / e / n / c / e",consequence,,,,"consequence (n) /ˈkɒn.sɪ.kwəns/: hậu quả, hệ lụy."
+11,5,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'bầu khí quyển': a / t / m / o / s / p / h / e / r / e,atmosphere,,,,atmosphere (n) /ˈæt.mə.sfɪər/: bầu khí quyển.
+11,5,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'khí thải, sự phát thải': e / m / i / s / s / i / o / n",emission,,,,"emission (n) /iˈmɪʃ.ən/: khí thải, sự phát thải."
+11,5,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'thải ra, giải phóng': r / e / l / e / a / s / e",release,,,,"release (v) /rɪˈliːs/: thải ra, giải phóng khí vào khí quyển."
+11,5,V,listen,absorb,absorb,,,,"absorb /əbˈzɔːb/ (v): hấp thụ (khí CO2, nhiệt lượng)."
+11,5,V,listen,methane,methane,,,,methane /ˈmiː.θeɪn/ (n): khí mê-tan (CH4).
+11,5,V,listen,impact,impact,,,,"impact /ˈɪm.pækt/ (n): tác động, ảnh hưởng mạnh mẽ."
+11,5,V,listen,sustainable,sustainable,,,,sustainable /səˈsteɪ.nə.bəl/ (adj): bền vững.
+11,5,V,listen,pollution,pollution,,,,pollution /pəˈluː.ʃən/ (n): sự ô nhiễm.

@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+10,9,V,mcq,Oil spills and chemical leaks can severely damage a coastal __ and kill marine species.,ecosystem,appliance,schedule,strategy,ecosystem (n): hệ sinh thái.
+10,9,V,mcq,Tropical rainforests support rich __ with thousands of plant and animal species living together.,biodiversity,deforestation,emission,pollution,biodiversity (n): đa dạng sinh học.
+10,9,V,mcq,"Cutting down mangroves destroys the natural __ of many birds, fish, and crabs.",habitat,pollutant,climate,rubbish,habitat (n): môi trường sống tự nhiên của một loài.
+10,9,V,mcq,Large-scale __ increases soil erosion and reduces the amount of carbon absorbed from the air.,deforestation,conservation,preservation,sustainability,deforestation (n): nạn phá rừng.
+10,9,V,mcq,Factories should treat waste water before releasing it so harmful __ do not enter rivers.,pollutants,habitats,ecosystems,resources,pollutant (n): chất gây ô nhiễm; pollution (n): tình trạng ô nhiễm.
+10,9,V,mcq,"Gases trapping heat in the atmosphere contribute to the __, warming the planet over time.",greenhouse effect,global warming,fossil fuel,climate change,greenhouse effect (n.phr): hiệu ứng nhà kính.
+10,9,V,mcq,Schools are encouraging students to reduce __ items such as plastic straws and cups.,single-use,renewable,sustainable,eco-friendly,single-use (adj): dùng một lần rồi bỏ.
+10,9,V,mcq,"Coal, oil, and natural gas are __ formed over millions of years from ancient organisms.",fossil fuels,solar panels,wind farms,green habits,fossil fuel (n.phr): nhiên liệu hóa thạch.
+10,9,V,mcq,"Untreated sewage can __ rivers, and toxic chemicals can __ local drinking water supplies.",pollute / contaminate,contaminate / pollute,conserve / emit,reuse / deplete,"pollute (làm ô nhiễm môi trường nói chung) vs. contaminate (làm nhiễm bẩn/nhiễm độc nước, đất, thực phẩm)."
+10,9,V,mcq,"Amur leopards are __ species, whereas dodos became __ centuries ago.",endangered / extinct,extinct / endangered,renewable / extinct,sustainable / endangered,endangered (đang có nguy cơ tuyệt chủng) vs. extinct (đã tuyệt chủng hoàn toàn).
+10,9,V,mcq,We should __ electricity at home and __ untouched mountain forests for future generations.,conserve / preserve,preserve / conserve,emit / contaminate,deplete / reuse,conserve (sử dụng hợp lý/tiết kiệm tài nguyên) vs. preserve (gìn giữ nguyên vẹn trạng thái tự nhiên).
+10,9,V,mcq,We __ glass jars for storage and __ old newspapers and metal cans into new products.,reuse / recycle,recycle / reuse,emit / deplete,contaminate / conserve,reuse (tái sử dụng nhiều lần) vs. recycle (tái chế qua quy trình xử lý thành sản phẩm mới).
+10,9,V,mcq,"Volunteers pick up street __ in parks, while factories must treat industrial __.",litter / waste,waste / litter,habitats / litter,emissions / litter,litter (rác nhỏ vứt bừa bãi nơi công cộng) vs. waste (chất thải nói chung).
+10,9,V,mcq,Smog __ respiratory health and has a harmful __ on vulnerable groups.,affects / effect,effects / affect,pollutes / affect,conserves / effect,affect (động từ tác động) vs. effect (danh từ sự tác động: have an effect on).
+10,9,V,mcq,"Without wide action, one beach clean-up is just __ compared to global ocean waste.",a drop in the ocean,the tip of the iceberg,a green lifestyle,a fossil fuel reserve,Idiom: a drop in the ocean (muối bỏ bể — tỷ lệ quá nhỏ so với nhu cầu lớn).
+10,9,V,mcq,Plastic litter washed onto beaches is only __; far more microplastics lie beneath the waves.,the tip of the iceberg,a drop in the ocean,a renewable source,a natural habitat,Idiom: tip of the iceberg (phần nổi của tảng băng chìm — phần nhỏ của vấn đề lớn).
+10,9,W,mcq,Over-logging leads to the rapid __ of valuable forest resources.,depletion,deplete,depleted,depleting,Sau 'the rapid' và trước 'of' cần danh từ: depletion (sự làm cạn kiệt).
+10,9,W,mcq,Wildlife __ helps protect rare animals and habitats in national parks.,conservation,conserve,conservative,conservatively,Wildlife conservation: sự bảo tồn động vật hoang dã.
+10,9,W,mcq,"Glass bottles, paper, and aluminium cans are easily __ at local facilities.",recyclable,recycle,recycled,recycling,Sau 'are easily' cần tính từ chỉ khả năng: recyclable (có thể tái chế).
+10,9,W,mcq,Cities need __ transport systems to cut traffic congestion and air pollution.,sustainable,sustain,sustainability,sustainably,Trước danh từ 'transport systems' cần tính từ: sustainable (bền vững).
+10,9,G,mcq,Students should __ on single-use plastic bags by carrying cloth totes when shopping.,cut down,break down,log out,catch up,Phrasal verb: cut down on sth (cắt giảm lượng dùng cái gì).
+10,9,G,mcq,Many rare species may __ completely if their forest habitats are destroyed.,die out,clean up,throw away,go green,"Phrasal verb: die out (tuyệt chủng, biến mất hoàn toàn)."
+10,9,V,fill,Global agreements help countries __ climate change and protect natural habitats.,tackle,,,,Collocation: tackle / combat climate change (giải quyết / chống lại biến đổi khí hậu).
+10,9,V,fill,Over-exploitation can __ natural resources that take centuries to form.,deplete,,,,Collocation: deplete natural resources (làm cạn kiệt tài nguyên thiên nhiên).
+10,9,V,fill,More households are __ a green lifestyle by saving water and electricity every day.,adopting,,,,Collocation: adopt a green / sustainable lifestyle (áp dụng lối sống xanh).
+10,9,V,fill,Even small daily actions can __ a big difference to local environmental protection.,make,,,,Collocation: make a difference (tạo ra sự khác biệt tích cực).
+10,9,V,fill,Coal-fired power plants __ large amounts of carbon dioxide into the atmosphere.,emit,,,,"emit (v): thải ra, phát ra khí thải hoặc nhiệt."
+10,9,G,fill,Toxic chemicals released into rivers can be harmful __ fish and aquatic plants.,to,,,,Cụm giới từ: be harmful to sb/sth (có hại cho ai/cái gì).
+10,9,G,fill,Many rare species are __ danger of extinction when their forests are cleared.,in,,,,Cụm giới từ: in danger of extinction (có nguy cơ tuyệt chủng).
+10,9,W,fill,Cloth shopping bags are __ and help reduce single-use plastic waste.,reusable,,,,reusable (adj): có thể tái sử dụng nhiều lần.
+10,9,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'môi trường': e / n / v / i / r / o / n / m / e / n / t,environment,,,,environment (n) /ɪnˈvaɪrənmənt/: môi trường.
+10,9,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'sự phát thải, khí thải': e / m / i / s / s / i / o / n",emission,,,,"emission (n) /ɪˈmɪʃn/: sự thải ra, khí thải."
+10,9,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'có thể tái tạo': r / e / n / e / w / a / b / l / e,renewable,,,,"renewable (adj) /rɪˈnjuːəbl/: có thể tái tạo (năng lượng mặt trời, gió)."
+10,9,W,scramble,"Sắp xếp chữ cái thành từ nghĩa là 'làm cạn kiệt, dùng hết sạch': e / x / h / a / u / s / t",exhaust,,,,"exhaust (v) /ɪɡˈzɔːst/: làm cạn kiệt, dùng hết sạch."
+10,9,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'động vật hoang dã': w / i / l / d / l / i / f / e,wildlife,,,,wildlife (n) /ˈwaɪldlaɪf/: động vật hoang dã.
+10,9,V,listen,contaminate,contaminate,,,,"contaminate /kənˈtæmɪneɪt/ (v): làm ô nhiễm, làm nhiễm bẩn nguồn nước/đất."
+10,9,V,listen,endangered,endangered,,,,endangered /ɪnˈdeɪndʒəd/ (adj): có nguy cơ tuyệt chủng.
+10,9,V,listen,preserve,preserve,,,,"preserve /prɪˈzɜːv/ (v): bảo tồn, giữ gìn nguyên vẹn."
+10,9,V,listen,impact,impact,,,,"impact /ˈɪmpækt/ (n, v): tác động, ảnh hưởng."
+10,9,V,listen,pollution,pollution,,,,pollution /pəˈluːʃn/ (n): sự ô nhiễm.

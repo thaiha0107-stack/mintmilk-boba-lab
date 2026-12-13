@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+12,3,V,mcq,"The design team changed the __ around the product, replacing plastic layers with a thin paper wrapper.",packaging,contents,container,label,"packaging (n, không đếm được): vật liệu bao gói."
+12,3,V,mcq,The school has installed a water station where students can __ their bottles whenever they are empty.,refill,remove,replace,release,refill (v): châm đầy lại (giữ nguyên chai và thêm nước).
+12,3,V,mcq,"Instead of melting the glass, Mai washed the same jar and used it to store rice. She decided to __ it.",reuse,reduce,decompose,recycle,reuse (v): dùng lại chính đồ vật đó nhiều lần.
+12,3,V,mcq,The factory turns waste paper into pulp and makes new notebooks. This process allows it to __ paper.,recycle,reuse,preserve,refill,recycle (v): xử lý vật liệu thải để tạo ra vật liệu/sản phẩm mới.
+12,3,V,mcq,Dry leaves and fruit peels gradually __ as organisms break them down in the compost pile.,decompose,accumulate,circulate,evaporate,decompose (v): phân hủy (qua quá trình sinh học hoặc hóa học).
+12,3,V,mcq,"Food residue can __ clean paper in the recycling bin, making it unsuitable for recycling.",contaminate,restore,conserve,preserve,"contaminate (v): làm nhiễm bẩn, khiến vật liệu không còn phù hợp để tái chế."
+12,3,V,mcq,"Vegetable scraps can be turned into __, an organic material used to improve garden soil.",compost,packaging,cardboard,landfill,compost (n): phân ủ hữu cơ giúp cải tạo đất và cung cấp dinh dưỡng.
+12,3,V,mcq,"Waste that cannot be recovered locally may be sent to a __ site, where it is buried.",landfill,recycling,composting,refill,landfill site: bãi chôn lấp rác.
+12,3,W,mcq,"The new system uses water more __, completing the same cleaning task with a smaller amount.",efficiently,efficient,efficiency,inefficient,Bổ nghĩa cho động từ 'uses' cần trạng từ: efficiently (một cách hiệu quả).
+12,3,W,mcq,Leaving a tap running while nobody needs water is a __ habit.,wasteful,waste,wasted,wastefully,wasteful (adj): gây lãng phí (bổ nghĩa cho danh từ 'habit').
+12,3,W,mcq,The report calls for a substantial __ in unnecessary plastic packaging.,reduction,reduce,reduces,reduced,Sau tính từ 'substantial' cần danh từ: reduction (sự cắt giảm).
+12,3,W,mcq,"The paper has already been processed from waste materials, so it is labelled __ paper.",recycled,recyclable,recycling,recycle,recycled (adj): đã qua tái chế; recyclable nói về khả năng có thể tái chế.
+12,3,W,mcq,"The centre accepts this type of plastic for processing into new products, so it is locally __.",recyclable,recycled,recycling,recycle,recyclable (adj): có thể đưa vào quy trình tái chế.
+12,3,W,mcq,The garden soil became more __ after the compost improved its ability to support plant growth.,fertile,fertilise,fertility,fertilisation,Sau 'became more' cần tính từ: fertile (màu mỡ).
+12,3,W,mcq,The tap switches off __ when the user moves their hands away from the sensor.,automatically,automatic,automation,automate,Bổ nghĩa cho cụm động từ 'switches off' cần trạng từ: automatically (một cách tự động).
+12,3,V,mcq,The school reduced waste by asking suppliers to deliver food with __ packaging.,less,fewer,several,many,packaging là danh từ không đếm được nên đi với 'less' (không dùng 'fewer').
+12,3,V,mcq,The material is designed to be used once and then discarded. It is described as __.,single-use,refillable,recycled,reusable,single-use (adj): thiết kế dùng một lần rồi bỏ.
+12,3,V,mcq,"According to the sign, students must wash the inside of empty jars with water. They need to __ the jars.",rinse out,wrap up,fill up,throw away,"Phrasal verb: rinse out (tráng, súc sạch bên trong hộp/lọ)."
+12,3,G,mcq,"These bottles can be used again, so please keep them rather than __.",throw them away,throw away them,throw them out of,throw them away from,"Với đại từ tân ngữ ('them'), phải đặt giữa động từ và tiểu từ: throw them away."
+12,3,V,mcq,The organisers want to __ unnecessary plastic packaging by replacing it with returnable containers.,get rid of,look forward to,make use of,keep up with,Phrasal verb: get rid of sth (loại bỏ hoàn toàn cái gì).
+12,3,V,mcq,"Reusable containers may cost more initially, but they can save money __ if used many times.",in the long run,at first sight,on the other hand,for the time being,Idiom: in the long run (về lâu dài).
+12,3,V,mcq,Items placed in the wrong bin may __ in landfill because the local centre cannot process them.,end up,give away,clean up,work out,Phrasal verb: end up in a place (cuối cùng rơi vào/ở một nơi nào đó).
+12,3,V,fill,"After dinner, Lan put the __ in the fridge so that the family could eat them the next day.",leftovers,,,,leftovers (n): thức ăn thừa sau bữa ăn.
+12,3,V,fill,The recycling centre asks residents to flatten __ boxes before putting them in the paper bin.,cardboard,,,,cardboard boxes: hộp bìa các-tông.
+12,3,G,fill,Some wild animals may mistake small pieces of plastic __ food and swallow them.,for,,,,Cấu trúc: mistake A for B (nhầm A là B).
+12,3,G,fill,The leaflet explains the recycling process __ residents who are unfamiliar with local rules.,to,,,,Cấu trúc: explain something to somebody (giải thích điều gì cho ai).
+12,3,G,fill,The class made use __ old cardboard boxes to build models for its green-living exhibition.,of,,,,Cụm từ cố định: make use of sth (tận dụng cái gì).
+12,3,G,fill,"After discussing several solutions, the school decided to put the most practical ones __ practice.",into,,,,Cụm từ cố định: put sth into practice (đưa cái gì vào thực tế).
+12,3,G,fill,Poor sorting can lead __ the contamination of otherwise recyclable materials.,to,,,,Cấu trúc: lead to + N/V-ing (dẫn đến điều gì).
+12,3,V,fill,The club will carry __ a survey to find out how much paper each classroom uses.,out,,,,Phrasal verb: carry out a survey (thực hiện một cuộc khảo sát).
+12,3,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'có thể dùng lại nhiều lần': r / e / u / s / a / b / l / e,reusable,,,,reusable (adj): có thể sử dụng lại nhiều lần.
+12,3,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'phân hủy': d / e / c / o / m / p / o / s / e,decompose,,,,decompose (v): phân hủy.
+12,3,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'chất gây ô nhiễm': p / o / l / l / u / t / a / n / t,pollutant,,,,pollutant (n): chất gây ô nhiễm.
+12,3,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'bãi chôn lấp rác': l / a / n / d / f / i / l / l,landfill,,,,landfill (n): bãi chôn lấp rác.
+12,3,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'bìa các-tông': c / a / r / d / b / o / a / r / d,cardboard,,,,cardboard (n): bìa các-tông.
+12,3,V,listen,contamination,contamination,,,,"contamination (n): sự nhiễm bẩn, ô nhiễm."
+12,3,V,listen,preservation,preservation,,,,"preservation (n): sự gìn giữ, bảo tồn."
+12,3,V,listen,packaging,packaging,,,,packaging (n): vật liệu bao gói (không đếm được).
+12,3,V,listen,sustainable,sustainable,,,,sustainable (adj): bền vững.
+12,3,V,listen,leftovers,leftovers,,,,leftovers (n): thức ăn thừa.

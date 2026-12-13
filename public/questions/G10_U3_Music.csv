@@ -1,0 +1,41 @@
+grade,unit,type,mode,question,correct,wrong1,wrong2,wrong3,note
+10,3,V,mcq,"The pianist will __ at the opening ceremony, accompanied by the school orchestra.",perform,compose,rehearse,audition,perform (v): biểu diễn trước khán giả.
+10,3,V,mcq,The club lends __ such as guitars and violins to students who cannot afford their own.,musical instruments,sound systems,stage costumes,recording studios,"musical instruments: nhạc cụ (guitars, violins...)."
+10,3,V,mcq,"To add a permanent copy to the school's online video library, Mai will __ the recording from her laptop.",upload,broadcast,stream,download,upload (v): tải tệp lên mạng.
+10,3,V,mcq,"Although he did not win, Nam finished second and became the __ of the singing competition.",runner-up,semi-finalist,finalist,champion,"runner-up (n): người về nhì, á quân."
+10,3,V,mcq,"During the interval, members of the __ remained in their seats while the performers went backstage.",audience,cast,crew,orchestra,audience (n): khán giả xem/nghe chương trình.
+10,3,V,mcq,The singer released a new __ containing one main track rather than a collection of ten songs.,single,soundtrack,playlist,album,"single (n): đĩa đơn, bản phát hành có một bài hát chính."
+10,3,V,mcq,The choir received an __ recognising its contribution to community music education.,award,allowance,advance,income,receive an award: nhận giải thưởng ghi nhận thành tích.
+10,3,V,mcq,Students wear traditional __ during the folk performance to represent the characters in the story.,costumes,uniforms,accessories,decorations,"costume (n): trang phục biểu diễn, lễ phục."
+10,3,V,mcq,Contestants with the fewest votes are __ and cannot compete in the next round.,eliminated,ranked,nominated,selected,eliminate (v): loại khỏi cuộc thi.
+10,3,V,mcq,The organisers created a welcoming __ by encouraging listeners to join in the final song.,atmosphere,reputation,programme,schedule,atmosphere (n): bầu không khí của sự kiện.
+10,3,W,mcq,"The review praised the emotional depth of her __, especially the way she interpreted the final song.",performance,perform,performed,performer,Sau 'her' cần danh từ chỉ màn biểu diễn: performance.
+10,3,W,mcq,"Because several equally skilled singers are seeking the same place, the selection process is highly __.",competitive,competitively,competition,competitor,Sau 'is highly' cần tính từ: competitive (có tính cạnh tranh cao).
+10,3,W,mcq,The school hopes to increase the __ of traditional music among younger listeners.,popularity,popular,popularise,popularly,Sau mạo từ 'the' và trước 'of' cần danh từ: popularity (sự phổ biến).
+10,3,W,mcq,"Soft instrumental music had a __ effect on the listeners, helping them unwind after a busy day.",relaxing,relaxed,relax,relaxation,relaxing (adj): mang lại cảm giác thư giãn (bổ nghĩa cho 'effect').
+10,3,W,mcq,The scholarship supports __ students who show exceptional ability in singing or playing instruments.,talented,talents,talentless,talent,"talented (adj): có tài năng, bổ nghĩa cho 'students'."
+10,3,G,mcq,Viewers can vote __ their favourite contestant through the programme's official website.,for,at,with,on,Cụm động từ: vote for somebody (bình chọn cho ai).
+10,3,G,mcq,Many teenagers identify __ the young singer because her songs describe pressures they also experience.,with,as,by,from,Cụm động từ: identify with somebody (đồng cảm với ai).
+10,3,G,mcq,The class came up __ a plan to combine a concert with a fundraiser for the library.,with,for,to,from,Cụm động từ: come up with an idea/a plan (nghĩ ra ý tưởng/kế hoạch).
+10,3,G,mcq,"At the costume show, each student dressed up __ a musician from a different decade.",as,for,with,by,Cụm động từ: dress up as somebody (hóa trang thành ai).
+10,3,G,mcq,"After discussing the finalists, the judges must decide __ the winner before the results are announced.",on,with,to,at,Cụm động từ: decide on the winner (quyết định người chiến thắng).
+10,3,V,mcq,"To demonstrate their actual singing ability, the contestants must perform __ rather than use a recorded track.",live,alive,lively,living,perform live /laɪv/: biểu diễn trực tiếp.
+10,3,V,mcq,The school concert will __ in the main hall on Saturday evening.,take place,take effect,take turns,take part,take place: diễn ra (dùng ở thể chủ động cho sự kiện).
+10,3,V,fill,"Unlike an actor or a dancer, a __ specialises in playing or creating music.",musician,,,,musician (n): người chơi hoặc sáng tác nhạc.
+10,3,V,fill,"Each __ in the workshop receives feedback, whether or not they enter the competition.",participant,,,,participant (n): người tham gia.
+10,3,V,fill,The traditional song celebrates the courage of national heroes and offers them __.,praise,,,,"praise (n, v): lời ca ngợi; ca ngợi."
+10,3,G,fill,Students who wish to participate __ the music workshop should register by Friday.,in,,,,Cấu trúc: participate in something (tham gia vào hoạt động gì).
+10,3,G,fill,The final result depends __ both the judges' scores and the audience's votes.,on,,,,Cấu trúc: depend on something (phụ thuộc vào điều gì).
+10,3,G,fill,Music education plays an important role __ helping students express their feelings.,in,,,,Cụm cố định: play an important role in (đóng vai trò quan trọng trong).
+10,3,W,fill,The audience became __ when the singer announced an unexpected encore.,excited,,,,excited (adj): cảm thấy hào hứng (miêu tả cảm xúc của người).
+10,3,W,fill,The charity concert received public __ for bringing music lessons to disadvantaged children.,recognition,,,,public recognition: sự công nhận của công chúng.
+10,3,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'khán giả': a / u / d / i / e / n / c / e,audience,,,,audience (n) /ˈɔːdiəns/: khán giả của chương trình.
+10,3,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'loại khỏi cuộc thi': e / l / i / m / i / n / a / t / e,eliminate,,,,eliminate (v) /ɪˈlɪmɪneɪt/: loại khỏi cuộc thi.
+10,3,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'trang phục biểu diễn': c / o / s / t / u / m / e,costume,,,,"costume (n) /ˈkɒstjuːm/: trang phục biểu diễn, lễ phục."
+10,3,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'lễ hội': f / e / s / t / i / v / a / l,festival,,,,festival (n) /ˈfestɪvl/: lễ hội.
+10,3,W,scramble,Sắp xếp chữ cái thành từ nghĩa là 'có tài năng': t / a / l / e / n / t / e / d,talented,,,,talented (adj) /ˈtæləntɪd/: có tài năng.
+10,3,V,listen,competition,competition,,,,"competition /ˌkɒmpəˈtɪʃn/ (n): cuộc thi, sự cạnh tranh."
+10,3,V,listen,atmosphere,atmosphere,,,,atmosphere /ˈætməsfɪə/ (n): bầu không khí của sự kiện.
+10,3,V,listen,traditional,traditional,,,,traditional /trəˈdɪʃənl/ (adj): thuộc truyền thống.
+10,3,V,listen,recognise,recognise,,,,"recognise /ˈrekəɡnaɪz/ (v): nhận ra, công nhận."
+10,3,V,listen,performance,performance,,,,"performance /pəˈfɔːməns/ (n): màn biểu diễn, tiết mục."
