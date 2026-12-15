@@ -1,6 +1,24 @@
-import React, { useState } from 'react';
-import { Trophy, X, Sparkles, Filter, Medal, Award, Coins, Star } from 'lucide-react';
+import React, { useState, useEffect, useMemo } from 'react';
+import {
+  Trophy,
+  X,
+  Sparkles,
+  Filter,
+  Medal,
+  Award,
+  Coins,
+  Star,
+  Wifi,
+  WifiOff,
+  RefreshCw,
+} from 'lucide-react';
 import { getCombinedLeaderboard, getRankInfo, normalizeGrade } from '../utils/storage';
+import {
+  resolveStudentLeaderboardId,
+  subscribeLiveLeaderboard,
+  syncStudentScoreToFirestore,
+} from '../utils/firebaseLeaderboard';
+import { resolveAvatarUrl } from '../utils/avatars';
 import { formatCoins } from '../config/pricingConfig';
 import { sound } from '../utils/sound';
 
@@ -10,15 +28,79 @@ export default function LeaderboardModal({ progress, onClose }) {
   const defaultGrade = normalizeGrade(progress?.grade, progress?.classCode);
   const [selectedGrade, setSelectedGrade] = useState(defaultGrade);
   const [onlyMyClass, setOnlyMyClass] = useState(false);
+  const [liveEntries, setLiveEntries] = useState(null);
+  const [syncStatus, setSyncStatus] = useState('connecting'); // 'connecting' | 'live' | 'offline'
 
-  const allEntries = getCombinedLeaderboard(progress);
+  const myDocId = resolveStudentLeaderboardId(progress);
   const normalizedMyClass = String(progress?.classCode || '10A1').trim().toUpperCase();
 
-  const filteredEntries = allEntries.filter((entry) => {
-    if (entry.grade !== selectedGrade) return false;
-    if (onlyMyClass && entry.classCode !== normalizedMyClass) return false;
-    return true;
-  });
+  useEffect(() => {
+    let active = true;
+    setSyncStatus('connecting');
+
+    if (progress?.hasSeenOnboarding) {
+      syncStudentScoreToFirestore(progress);
+    }
+
+    const unsubscribe = subscribeLiveLeaderboard(
+      (entries) => {
+        if (!active) return;
+        setLiveEntries(entries);
+        setSyncStatus('live');
+      },
+      () => {
+        if (!active) return;
+        setSyncStatus('offline');
+      },
+      120
+    );
+
+    return () => {
+      active = false;
+      unsubscribe?.();
+    };
+  }, [myDocId, progress?.hasSeenOnboarding]);
+
+  const allEntries = useMemo(() => {
+    if (syncStatus === 'live' && Array.isArray(liveEntries)) {
+      const normalized = liveEntries.map((entry) => ({
+        ...entry,
+        isCurrentPlayer:
+          entry.id === myDocId ||
+          entry.profileId === myDocId ||
+          (Boolean(progress?.profileId) && entry.profileId === progress.profileId),
+      }));
+
+      // Ensure active student appears immediately even before first echo write arrives
+      const hasMe = normalized.some((e) => e.isCurrentPlayer);
+      if (!hasMe && progress?.hasSeenOnboarding && String(progress?.playerName || '').trim()) {
+        normalized.push({
+          id: myDocId,
+          profileId: myDocId,
+          playerName: String(progress.playerName).trim(),
+          grade: normalizeGrade(progress.grade, progress.classCode),
+          classCode: normalizedMyClass || '10A1',
+          avatar: resolveAvatarUrl(progress.avatar),
+          exp: Math.max(0, Number(progress.exp) || 0),
+          coins: Math.max(0, Number(progress.coins) || 0),
+          totalThreeStars: Math.max(0, Number(progress.totalThreeStars) || 0),
+          isCurrentPlayer: true,
+        });
+      }
+
+      return normalized.sort((a, b) => (b.exp - a.exp) || (b.coins - a.coins));
+    }
+
+    return getCombinedLeaderboard(progress);
+  }, [syncStatus, liveEntries, myDocId, normalizedMyClass, progress]);
+
+  const filteredEntries = useMemo(() => {
+    return allEntries.filter((entry) => {
+      if (entry.grade !== selectedGrade) return false;
+      if (onlyMyClass && entry.classCode !== normalizedMyClass) return false;
+      return true;
+    });
+  }, [allEntries, selectedGrade, onlyMyClass, normalizedMyClass]);
 
   const renderRankPosition = (idx) => {
     if (idx === 0) return <Medal className="w-4 h-4 text-amber-500 mx-auto" />;
@@ -29,18 +111,39 @@ export default function LeaderboardModal({ progress, onClose }) {
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/55 backdrop-blur-sm p-3 pb-safe overflow-x-hidden">
-      <div className="w-full max-w-full sm:max-w-[366px] max-h-[88dvh] flex flex-col rounded-3xl bg-cream-50 border-4 border-blush-300 shadow-2xl overflow-hidden">
+      <div className="w-full max-w-full sm:max-w-[380px] max-h-[88dvh] flex flex-col rounded-3xl bg-cream-50 border-4 border-blush-300 shadow-2xl overflow-hidden">
         {/* Header */}
         <div className="flex items-center justify-between px-4 py-3 bg-gradient-to-r from-mint-100 via-cream-50 to-blush-100 border-b border-mint-200 shrink-0">
-          <div className="flex items-center gap-2">
-            <div className="w-9 h-9 rounded-2xl bg-amber-100 border-2 border-amber-300 flex items-center justify-center text-amber-600 shadow-sm">
+          <div className="flex items-center gap-2 min-w-0">
+            <div className="w-9 h-9 rounded-2xl bg-amber-100 border-2 border-amber-300 flex items-center justify-center text-amber-600 shadow-sm shrink-0">
               <Trophy className="w-5 h-5" />
             </div>
-            <div>
-              <h2 className="font-display text-base font-bold text-slate-800 leading-tight">
-                Class Leaderboard
-              </h2>
-              <p className="text-[10px] font-bold text-mint-700">
+            <div className="min-w-0">
+              <div className="flex items-center gap-1.5 flex-wrap">
+                <h2 className="font-display text-base font-bold text-slate-800 leading-tight">
+                  Class Leaderboard
+                </h2>
+                {syncStatus === 'live' ? (
+                  <span
+                    data-testid="leaderboard-live-badge"
+                    className="inline-flex items-center gap-1 rounded-full bg-mint-500 text-white px-2 py-0.5 text-[9px] font-extrabold shadow-xs"
+                  >
+                    <Wifi className="w-2.5 h-2.5 shrink-0" />
+                    <span>LIVE</span>
+                  </span>
+                ) : syncStatus === 'connecting' ? (
+                  <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 text-amber-800 border border-amber-300 px-2 py-0.5 text-[9px] font-extrabold">
+                    <RefreshCw className="w-2.5 h-2.5 animate-spin shrink-0" />
+                    <span>Syncing</span>
+                  </span>
+                ) : (
+                  <span className="inline-flex items-center gap-1 rounded-full bg-slate-200 text-slate-700 px-2 py-0.5 text-[9px] font-extrabold">
+                    <WifiOff className="w-2.5 h-2.5 shrink-0" />
+                    <span>Local</span>
+                  </span>
+                )}
+              </div>
+              <p className="text-[10px] font-bold text-mint-700 truncate">
                 Barista Rankings · Grade {selectedGrade}
               </p>
             </div>
@@ -49,7 +152,7 @@ export default function LeaderboardModal({ progress, onClose }) {
             type="button"
             onClick={onClose}
             aria-label="Close leaderboard"
-            className="rounded-full bg-white p-1.5 text-slate-500 border border-slate-200 active:scale-90"
+            className="rounded-full bg-white p-1.5 text-slate-500 border border-slate-200 active:scale-90 shrink-0"
           >
             <X className="w-4 h-4" />
           </button>
@@ -83,7 +186,10 @@ export default function LeaderboardModal({ progress, onClose }) {
           <div className="flex items-center justify-between">
             <span className="text-[10px] font-bold text-slate-500 flex items-center gap-1">
               <Sparkles className="w-3 h-3 text-amber-500" />
-              Showing {filteredEntries.length} baristas
+              <span>
+                Showing {filteredEntries.length} baristas
+                {syncStatus === 'live' ? ' (Firestore Real-time)' : ''}
+              </span>
             </span>
             <button
               type="button"
@@ -105,9 +211,14 @@ export default function LeaderboardModal({ progress, onClose }) {
 
         {/* Scrollable Ranked Rows */}
         <div className="flex-1 overflow-y-auto thin-scroll p-3 space-y-2">
-          {filteredEntries.length === 0 ? (
+          {syncStatus === 'connecting' && filteredEntries.length === 0 ? (
+            <div className="rounded-2xl bg-white p-5 border-2 border-dashed border-mint-200 text-center text-xs font-bold text-mint-700 flex items-center justify-center gap-2">
+              <RefreshCw className="w-4 h-4 animate-spin" />
+              <span>Connecting to class leaderboard...</span>
+            </div>
+          ) : filteredEntries.length === 0 ? (
             <div className="rounded-2xl bg-white p-5 border-2 border-dashed border-mint-200 text-center text-xs font-bold text-slate-500">
-              No baristas in {normalizedMyClass} for Grade {selectedGrade} yet.
+              No baristas in {onlyMyClass ? normalizedMyClass : `Grade ${selectedGrade}`} yet. Play and earn EXP to claim #1!
             </div>
           ) : (
             filteredEntries.map((entry, idx) => {

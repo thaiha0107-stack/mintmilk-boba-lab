@@ -75,6 +75,7 @@ import {
   saveStudyFocus,
   subscribeQuestionRegistry,
 } from './utils/questionRegistry';
+import { syncStudentScoreToFirestore } from './utils/firebaseLeaderboard';
 import { initCsvQuestionBank } from './utils/questionBankStore';
 import { sound } from './utils/sound';
 import { warmupSpeechVoices } from './utils/speech';
@@ -513,6 +514,7 @@ export default function App() {
     upsertLeaderboardEntry(progress);
     if (progress.hasSeenOnboarding) {
       setSavedProfiles(upsertProfileSnapshot(progress));
+      syncStudentScoreToFirestore(progress);
     }
     sound.setEnabled(progress.soundEnabled);
   }, [progress]);
@@ -820,7 +822,8 @@ export default function App() {
     const resolvedGrade = grade || 10;
     setProgress((prev) => ({
       ...prev,
-      profileId: prev.profileId || genProfileId(),
+      profileId:
+        prev.profileId && prev.profileId !== 'prof-primary' ? prev.profileId : genProfileId(),
       playerName,
       grade: resolvedGrade,
       classCode,
